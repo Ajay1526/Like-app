@@ -1,0 +1,4090 @@
+{
+  "duration": 120,
+  "neg": 0.25,
+  "sections": [
+    {
+      "name": "General Intelligence and Reasoning Ability",
+      "nameHi": "सामान्य बुद्धिमत्ता और तर्क क्षमता",
+      "questions": [
+        {
+          "qid": "441009778468",
+          "qEn": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only.\n(Left) Z A X C V E T G R I P L N K (Right)\nHow many consonants are there, which are immediately preceded by vowels?",
+          "qHi": "निम्नलिखित अक्षर-श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) Z A X C V E T G R I P L N K (दाएँ)\nऐसे कितने व्यंजन हैं, जिनके ठीक पहले स्वर है?",
+          "optEn": [
+            "Two",
+            "Three",
+            "Five",
+            "Four"
+          ],
+          "optHi": [
+            "दो",
+            "तीन",
+            "पाँच",
+            "चार"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463277",
+          "qEn": "Seven boxes R, A, C, K, E, T and S are kept one over the other but not necessarily in the same order. Only four boxes are kept between E and K. Only R is kept above E. Only two boxes are kept between A and T. C is kept immediately above S. T is not kept immediately above C. Which box is kept fourth from the top?",
+          "qHi": "सात डिब्बे R, A, C, K, E, T और S एक के ऊपर एक रखे हैं, परन्तु आवश्यक नहीं कि इसी क्रम में हों। E और K के बीच केवल चार डिब्बे हैं। E के ऊपर केवल R है। A और T के बीच केवल दो डिब्बे हैं। C, S के ठीक ऊपर है। T, C के ठीक ऊपर नहीं है। ऊपर से चौथे स्थान पर कौन-सा डिब्बा है?",
+          "optEn": [
+            "K",
+            "A",
+            "C",
+            "R"
+          ],
+          "optHi": [
+            "K",
+            "A",
+            "C",
+            "R"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009778464",
+          "qEn": "Refer to the following letter series and answer the question. Counting to be done from left to right only.\n(Left) K L M N P Q R S T U V W X (Right)\nHow many such letters are there which are immediately preceded by a consonant and also immediately followed by a vowel?",
+          "qHi": "निम्नलिखित अक्षर-श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) K L M N P Q R S T U V W X (दाएँ)\nऐसे कितने अक्षर हैं जिनके ठीक पहले व्यंजन है और ठीक बाद स्वर भी है?",
+          "optEn": [
+            "Three",
+            "Two",
+            "None",
+            "One"
+          ],
+          "optHi": [
+            "तीन",
+            "दो",
+            "कोई नहीं",
+            "एक"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091510346",
+          "qEn": "In a code language,\n'A + B' means 'A is the son of B'\n'A - B' means 'A is the brother of B'\n'A x B' means 'A is the wife of B'\n'A & B' means 'A is the father of B'\nWhich of the following mean that G is the brother of P?\nI. G + F - K x L & P\nII. G + F x K & L - P\nIII. G - F + K x L & P\nIV. G x F + K & L - P",
+          "qHi": "एक कूट भाषा में,\n'A + B' का अर्थ है 'A, B का पुत्र है'\n'A - B' का अर्थ है 'A, B का भाई है'\n'A x B' का अर्थ है 'A, B की पत्नी है'\n'A & B' का अर्थ है 'A, B का पिता है'\nनिम्नलिखित में से किनका अर्थ है कि G, P का भाई है?\nI. G + F - K x L & P\nII. G + F x K & L - P\nIII. G - F + K x L & P\nIV. G x F + K & L - P",
+          "optEn": [
+            "Both II and III",
+            "Both I and IV",
+            "Both II and IV",
+            "Both I and III"
+          ],
+          "optHi": [
+            "II और III दोनों",
+            "I और IV दोनों",
+            "II और IV दोनों",
+            "I और III दोनों"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009783037",
+          "qEn": "Each vowel in the word CONTAIN is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be fifth from the left in the new group of letters thus formed?",
+          "qHi": "शब्द CONTAIN में प्रत्येक स्वर को अंग्रेज़ी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से और प्रत्येक व्यंजन को उसके ठीक पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने नए अक्षर-समूह में बाएँ से पाँचवाँ अक्षर निम्नलिखित में से कौन-सा होगा?",
+          "optEn": [
+            "L",
+            "B",
+            "N",
+            "M"
+          ],
+          "optHi": [
+            "L",
+            "B",
+            "N",
+            "M"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463160",
+          "qEn": "W, I, N, T, E, R and S are sitting around a circular table facing the centre of the table. Only one person sits between T and W when counted from the left of W. N sits third to the right of S. E sits third to the left of R. N sits to the immediate right of E. I is not an immediate neighbor of E. How many people sit between I and W when counted from the right of I?",
+          "qHi": "W, I, N, T, E, R और S एक गोल मेज़ के चारों ओर मेज़ के केन्द्र की ओर मुख करके बैठे हैं। W के बाएँ से गिनने पर T और W के बीच केवल एक व्यक्ति बैठा है। N, S के दाएँ तीसरे स्थान पर बैठा है। E, R के बाएँ तीसरे स्थान पर बैठा है। N, E के ठीक दाएँ बैठा है। I, E का निकटतम पड़ोसी नहीं है। I के दाएँ से गिनने पर I और W के बीच कितने लोग बैठे हैं?",
+          "optEn": [
+            "Four",
+            "Three",
+            "Two",
+            "One"
+          ],
+          "optHi": [
+            "चार",
+            "तीन",
+            "दो",
+            "एक"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463366",
+          "qEn": "C, O, B, R, A and S live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6. Only two people lives between B and S. Only C lives above A. R lives on an even numbered floor. B lives on the lowermost floor. How many people live between O and C?",
+          "qHi": "C, O, B, R, A और S एक ही इमारत की छह अलग-अलग मंज़िलों पर रहते हैं। इमारत की सबसे निचली मंज़िल का नंबर 1 है, उसके ऊपर वाली का नंबर 2 है और इसी प्रकार सबसे ऊपरी मंज़िल का नंबर 6 है। B और S के बीच केवल दो लोग रहते हैं। A के ऊपर केवल C रहता है। R सम संख्या वाली मंज़िल पर रहता है। B सबसे निचली मंज़िल पर रहता है। O और C के बीच कितने लोग रहते हैं?",
+          "optEn": [
+            "Two",
+            "Three",
+            "Four",
+            "One"
+          ],
+          "optHi": [
+            "दो",
+            "तीन",
+            "चार",
+            "एक"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463393",
+          "qEn": "In a certain code language, 'PACE' is coded as '1835' and 'CAME' is coded as '9315'. What is the code for 'M' in the given code language?",
+          "qHi": "एक निश्चित कूट भाषा में, 'PACE' को '1835' और 'CAME' को '9315' लिखा जाता है। दी गई कूट भाषा में 'M' का कूट क्या है?",
+          "optEn": [
+            "1",
+            "3",
+            "8",
+            "9"
+          ],
+          "optHi": [
+            "1",
+            "3",
+            "8",
+            "9"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091737687",
+          "qEn": "S is the only daughter of T. T is married to U. V is the son of U. W is the brother of V. How is S related to W?",
+          "qHi": "S, T की इकलौती पुत्री है। T का विवाह U से हुआ है। V, U का पुत्र है। W, V का भाई है। S का W से क्या संबंध है?",
+          "optEn": [
+            "Sister's daughter",
+            "Father's sister",
+            "Mother's sister",
+            "Sister"
+          ],
+          "optHi": [
+            "बहन की पुत्री",
+            "पिता की बहन",
+            "माता की बहन",
+            "बहन"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009788338",
+          "qEn": "Seven people F, G, H, Q, R, S and T are sitting in a straight line facing north. Only two people sit between T and R. R sits to the immediate left of H. Only two people sit to the right of H. Only two people sit between H and S. F sits to the immediate right of G. Who sits at third position from the left end of the line?",
+          "qHi": "सात लोग F, G, H, Q, R, S और T उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। T और R के बीच केवल दो लोग बैठे हैं। R, H के ठीक बाएँ बैठा है। H के दाएँ केवल दो लोग बैठे हैं। H और S के बीच केवल दो लोग बैठे हैं। F, G के ठीक दाएँ बैठा है। पंक्ति के बाएँ सिरे से तीसरे स्थान पर कौन बैठा है?",
+          "optEn": [
+            "G",
+            "S",
+            "T",
+            "Q"
+          ],
+          "optHi": [
+            "G",
+            "S",
+            "T",
+            "Q"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463225",
+          "qEn": "Seven people, G, L, A, M, O, U and R are sitting in a row, facing north. Only two people sit to the left of R. Only three people sit between R and L. U sits second to the right of R. Only two people sit between U and O. G sits at some place to the right of A but at some place to the left of M. How many people sit to the right of G?",
+          "qHi": "सात लोग G, L, A, M, O, U और R उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R के बाएँ केवल दो लोग बैठे हैं। R और L के बीच केवल तीन लोग बैठे हैं। U, R के दाएँ दूसरे स्थान पर बैठा है। U और O के बीच केवल दो लोग बैठे हैं। G, A के दाएँ किसी स्थान पर, परन्तु M के बाएँ किसी स्थान पर बैठा है। G के दाएँ कितने लोग बैठे हैं?",
+          "optEn": [
+            "Two",
+            "Three",
+            "Four",
+            "One"
+          ],
+          "optHi": [
+            "दो",
+            "तीन",
+            "चार",
+            "एक"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463298",
+          "qEn": "Dhruv ranked 9th from the bottom and 6th from the top in his class. How many students are there in his class?",
+          "qHi": "ध्रुव अपनी कक्षा में नीचे से 9वें और ऊपर से 6ठे स्थान पर है। उसकी कक्षा में कितने विद्यार्थी हैं?",
+          "optEn": [
+            "12",
+            "13",
+            "14",
+            "11"
+          ],
+          "optHi": [
+            "12",
+            "13",
+            "14",
+            "11"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009792138",
+          "qEn": "Refer to the following letter series and answer the question. Counting to be done from left to right only.\n(Left) N A J K I A B C U E T X A I R A W U Q V S L (Right)\nHow many such vowels are there each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+          "qHi": "निम्नलिखित अक्षर-श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) N A J K I A B C U E T X A I R A W U Q V S L (दाएँ)\nऐसे कितने स्वर हैं जिनमें से प्रत्येक के ठीक पहले व्यंजन है और ठीक बाद स्वर भी है?",
+          "optEn": [
+            "None",
+            "Two",
+            "One",
+            "Three"
+          ],
+          "optHi": [
+            "कोई नहीं",
+            "दो",
+            "एक",
+            "तीन"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463319",
+          "qEn": "Each of P, I, C, T, U, R and E has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. Only two people have exam between C and T. Only two people have exam between I and P. Only two people have exam between E and P. No one has exam after E. U has exam on one of the days before R. T has exam immediately after R. Who has exam on Wednesday?",
+          "qHi": "P, I, C, T, U, R और E में से प्रत्येक की परीक्षा उसी सप्ताह के सोमवार से रविवार तक अलग-अलग दिन है। C और T के बीच केवल दो लोगों की परीक्षा है। I और P के बीच केवल दो लोगों की परीक्षा है। E और P के बीच केवल दो लोगों की परीक्षा है। E के बाद किसी की परीक्षा नहीं है। U की परीक्षा R से पहले किसी एक दिन है। T की परीक्षा R के ठीक बाद है। बुधवार को किसकी परीक्षा है?",
+          "optEn": [
+            "P",
+            "I",
+            "C",
+            "T"
+          ],
+          "optHi": [
+            "P",
+            "I",
+            "C",
+            "T"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009790807",
+          "qEn": "Refer to the following letter, symbol series and answer the question. Counting to be done from left to right only.\n(Left) G € € R L $ Q € T $ W € Y B % J % I V % R © (Right)\nHow many such symbol are there each of which is immediately preceded by a letter and also immediately followed by a letter?",
+          "qHi": "निम्नलिखित अक्षर, प्रतीक श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) G € € R L $ Q € T $ W € Y B % J % I V % R © (दाएँ)\nऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले अक्षर है और ठीक बाद अक्षर भी है?",
+          "optEn": [
+            "Seven",
+            "Eight",
+            "Six",
+            "Nine"
+          ],
+          "optHi": [
+            "सात",
+            "आठ",
+            "छह",
+            "नौ"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009778820",
+          "qEn": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only.\n(Left) B M I I Y D X E H R C I G J X Z A N T U E W (Right)\nHow many such consonants are there, each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+          "qHi": "निम्नलिखित अक्षर-श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) B M I I Y D X E H R C I G J X Z A N T U E W (दाएँ)\nऐसे कितने व्यंजन हैं, जिनमें से प्रत्येक के ठीक पहले व्यंजन है और ठीक बाद स्वर भी है?",
+          "optEn": [
+            "Four",
+            "Five",
+            "Seven",
+            "Six"
+          ],
+          "optHi": [
+            "चार",
+            "पाँच",
+            "सात",
+            "छह"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009795114",
+          "qEn": "Refer to the following series and answer the question (all numbers are single-digit numbers only). Counting to be done from left to right only.\n(Left) 1 6 3 7 4 9 5 2 8 7 1 6 4 3 9 7 5 8 2 4 7 1 2 3 9 8 5 (Right)\nHow many such even digits are there each of which is immediately followed by an odd digit and also immediately preceded by another odd digit?",
+          "qHi": "निम्नलिखित श्रृंखला को देखकर प्रश्न का उत्तर दीजिए (सभी संख्याएँ केवल एक-अंकीय हैं)। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) 1 6 3 7 4 9 5 2 8 7 1 6 4 3 9 7 5 8 2 4 7 1 2 3 9 8 5 (दाएँ)\nऐसे कितने सम अंक हैं जिनमें से प्रत्येक के ठीक बाद विषम अंक है और ठीक पहले भी एक अन्य विषम अंक है?",
+          "optEn": [
+            "Three",
+            "Two",
+            "One",
+            "Four"
+          ],
+          "optHi": [
+            "तीन",
+            "दो",
+            "एक",
+            "चार"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009778103",
+          "qEn": "Refer to the following letter series and answer the question. Counting to be done from left to right only.\n(Left) Y U J Z Z H U K X E Y K A O O E N W J (Right)\nHow many such vowels are there each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+          "qHi": "निम्नलिखित अक्षर-श्रृंखला को देखकर प्रश्न का उत्तर दीजिए। गिनती केवल बाएँ से दाएँ करनी है।\n(बाएँ) Y U J Z Z H U K X E Y K A O O E N W J (दाएँ)\nऐसे कितने स्वर हैं जिनमें से प्रत्येक के ठीक पहले व्यंजन है और ठीक बाद स्वर भी है?",
+          "optEn": [
+            "Four",
+            "Three",
+            "One",
+            "Two"
+          ],
+          "optHi": [
+            "चार",
+            "तीन",
+            "एक",
+            "दो"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091463179",
+          "qEn": "W, I, N, T, E, R and S are sitting around a circular table facing the centre of the table. Only one person sits between I and N when counted from the left of N. W sits third to the right of S. R sits third to the left of E. W sits to the immediate right of R. T is not an immediate neighbor of R. Who sits second to the left of I?",
+          "qHi": "W, I, N, T, E, R और S एक गोल मेज़ के चारों ओर मेज़ के केन्द्र की ओर मुख करके बैठे हैं। N के बाएँ से गिनने पर I और N के बीच केवल एक व्यक्ति बैठा है। W, S के दाएँ तीसरे स्थान पर बैठा है। R, E के बाएँ तीसरे स्थान पर बैठा है। W, R के ठीक दाएँ बैठा है। T, R का निकटतम पड़ोसी नहीं है। I के बाएँ दूसरे स्थान पर कौन बैठा है?",
+          "optEn": [
+            "E",
+            "R",
+            "W",
+            "T"
+          ],
+          "optHi": [
+            "E",
+            "R",
+            "W",
+            "T"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009795962",
+          "qEn": "In a certain code language, 'CRAB' is coded as '8147' and 'CRAM' is coded as '4851'. What is the code for 'M' in the given code language?",
+          "qHi": "एक निश्चित कूट भाषा में, 'CRAB' को '8147' और 'CRAM' को '4851' लिखा जाता है। दी गई कूट भाषा में 'M' का कूट क्या है?",
+          "optEn": [
+            "1",
+            "8",
+            "5",
+            "4"
+          ],
+          "optHi": [
+            "1",
+            "8",
+            "5",
+            "4"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "General Intelligence and Reasoning Ability1",
+      "nameHi": "सामान्य बुद्धिमत्ता और तर्क क्षमता 1",
+      "questions": [
+        {
+          "qid": "441009755853",
+          "qEn": "In the following triad, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one that follows the same logic.\nCARS - ARCS - SRAC\nDAKE - AKDE - EKAD",
+          "qHi": "निम्नलिखित त्रिक में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क का अनुसरण करते हुए अगले समूह से संबंधित है। दिए गए विकल्पों में से वह चुनिए जो उसी तर्क का अनुसरण करता है।\nCARS - ARCS - SRAC\nDAKE - AKDE - EKAD",
+          "optEn": [
+            "GIND - INGD - INDG",
+            "POST - PSOT - TSOP",
+            "WALK - AWLK - KALW",
+            "FEAT - EAFT - TAEF"
+          ],
+          "optHi": [
+            "GIND - INGD - INDG",
+            "POST - PSOT - TSOP",
+            "WALK - AWLK - KALW",
+            "FEAT - EAFT - TAEF"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009590784",
+          "qEn": "9 is related to 22 following a certain logic. Following the same logic, 13 is related to 30. To which of the following is 17 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+          "qHi": "9 एक निश्चित तर्क का अनुसरण करते हुए 22 से संबंधित है। उसी तर्क का अनुसरण करते हुए, 13, 30 से संबंधित है। उसी तर्क का अनुसरण करते हुए 17 निम्नलिखित में से किससे संबंधित है? (नोट: संक्रियाएँ पूरी संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में विभाजित किए बिना। उदाहरण के लिए 13 – 13 पर जोड़ने/घटाने/गुणा करने जैसी संक्रियाएँ की जा सकती हैं। 13 को 1 और 3 में विभाजित करके फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमत नहीं है।)",
+          "optEn": [
+            "38",
+            "50",
+            "46",
+            "42"
+          ],
+          "optHi": [
+            "38",
+            "50",
+            "46",
+            "42"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009788491",
+          "qEn": "Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "qHi": "वर्णानुक्रम के आधार पर, निम्नलिखित चार में से तीन एक निश्चित प्रकार से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन-सा है जो उस समूह से संबंधित नहीं है?\n(नोट: विषम का निर्धारण व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति के आधार पर नहीं है)",
+          "optEn": [
+            "PRM",
+            "IKF",
+            "DLP",
+            "SUP"
+          ],
+          "optHi": [
+            "PRM",
+            "IKF",
+            "DLP",
+            "SUP"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091522437",
+          "qEn": "If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 6178325, what will be the sum of the digits which are second from the left and third from the right?",
+          "qHi": "यदि संख्या 6178325 में प्रत्येक विषम अंक में 1 जोड़ा जाए और प्रत्येक सम अंक से 2 घटाया जाए, तो बाएँ से दूसरे और दाएँ से तीसरे अंक का योग क्या होगा?",
+          "optEn": [
+            "5",
+            "4",
+            "6",
+            "7"
+          ],
+          "optHi": [
+            "5",
+            "4",
+            "6",
+            "7"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009553864",
+          "qEn": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged?\n79 + 7 ÷ 9 – 98 × 7 = ?",
+          "qHi": "यदि ‘+’ और ‘–’ को आपस में बदल दिया जाए तथा ‘×’ और ‘÷’ को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में ‘?’ के स्थान पर क्या आएगा?\n79 + 7 ÷ 9 – 98 × 7 = ?",
+          "optEn": [
+            "28",
+            "26",
+            "30",
+            "33"
+          ],
+          "optHi": [
+            "28",
+            "26",
+            "30",
+            "33"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091522574",
+          "qEn": "What should come in place of ? in the given series based on the English alphabetical order?\nZXW YWV XVU WUT ?",
+          "qHi": "अंग्रेज़ी वर्णानुक्रम के आधार पर दी गई श्रृंखला में ? के स्थान पर क्या आना चाहिए?\nZXW YWV XVU WUT ?",
+          "optEn": [
+            "VTS",
+            "VWY",
+            "VSR",
+            "VUR"
+          ],
+          "optHi": [
+            "VTS",
+            "VWY",
+            "VSR",
+            "VUR"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009792670",
+          "qEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "qHi": "अंग्रेज़ी वर्णानुक्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित प्रकार से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन-सा है जो उस समूह से संबंधित नहीं है?\n(नोट: विषम का निर्धारण व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति के आधार पर नहीं है)",
+          "optEn": [
+            "CA−BZ",
+            "US−TR",
+            "PN−OM",
+            "QO−OP"
+          ],
+          "optHi": [
+            "CA−BZ",
+            "US−TR",
+            "PN−OM",
+            "QO−OP"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009792043",
+          "qEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "qHi": "अंग्रेज़ी वर्णानुक्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित प्रकार से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन-सा है जो उस समूह से संबंधित नहीं है?\n(नोट: विषम का निर्धारण व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति के आधार पर नहीं है)",
+          "optEn": [
+            "XL - BP",
+            "FA - JG",
+            "JC - NG",
+            "ZR - DV"
+          ],
+          "optHi": [
+            "XL - BP",
+            "FA - JG",
+            "JC - NG",
+            "ZR - DV"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091482940",
+          "qEn": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below.",
+          "qHi": "जब दर्पण को नीचे दिखाए अनुसार PQ पर रखा जाए, तो दी गई आकृति की सही दर्पण छवि चुनिए।",
+          "optEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optHi": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": "",
+          "img": "images/reasoning1_q9_question.png",
+          "imgEn": "images/reasoning1_q9_question.png",
+          "imgHi": "images/reasoning1_q9_question.png",
+          "optImg": [
+            "images/reasoning1_q9_option1.png",
+            "images/reasoning1_q9_option2.png",
+            "images/reasoning1_q9_option3.png",
+            "images/reasoning1_q9_option4.png"
+          ]
+        },
+        {
+          "qid": "441009790899",
+          "qEn": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern.\nLIF−BYV\nGDA−WTQ",
+          "qHi": "वह युग्म चुनिए जो उसी पैटर्न का अनुसरण करता है जिसका अनुसरण नीचे दिए गए दो युग्म-समूह करते हैं। दोनों युग्म एक ही पैटर्न का अनुसरण करते हैं।\nLIF−BYV\nGDA−WTQ",
+          "optEn": [
+            "WTQ−LJF",
+            "WSO−MJG",
+            "WSO−LIF",
+            "WTQ−MJG"
+          ],
+          "optHi": [
+            "WTQ−LJF",
+            "WSO−MJG",
+            "WSO−LIF",
+            "WTQ−MJG"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091522329",
+          "qEn": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, what will come in place of the question mark ‘?’ in the following equation?\n9 A 12 B 44 D 44 C 24 = ?",
+          "qHi": "यदि ‘A’ का अर्थ ‘÷’ है, ‘B’ का अर्थ ‘×’ है, ‘C’ का अर्थ ‘+’ है और ‘D’ का अर्थ ‘−’ है, तो निम्नलिखित समीकरण में प्रश्न-चिह्न ‘?’ के स्थान पर क्या आएगा?\n9 A 12 B 44 D 44 C 24 = ?",
+          "optEn": [
+            "11",
+            "15",
+            "14",
+            "13"
+          ],
+          "optHi": [
+            "11",
+            "15",
+            "14",
+            "13"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009590081",
+          "qEn": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)\n(5, 11, 7)\n(9, 19, 15)",
+          "qHi": "वह समुच्चय चुनिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चयों की संख्याएँ संबंधित हैं। (नोट: संक्रियाएँ पूरी संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में विभाजित किए बिना। उदाहरण के लिए 13 – 13 पर जोड़ने/घटाने/गुणा करने आदि जैसी संक्रियाएँ की जा सकती हैं। 13 को 1 और 3 में विभाजित करके फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमत नहीं है।)\n(5, 11, 7)\n(9, 19, 15)",
+          "optEn": [
+            "(12, 25, 21)",
+            "(8, 14, 10)",
+            "(7, 13, 9)",
+            "(11, 21, 17)"
+          ],
+          "optHi": [
+            "(12, 25, 21)",
+            "(8, 14, 10)",
+            "(7, 13, 9)",
+            "(11, 21, 17)"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091475793",
+          "qEn": "TVXV is related to XZBZ in a certain way based on the English alphabetical order. In the same way, HJLJ is related to LNPN. To which of the following is EGIG related to, following the same logic?",
+          "qHi": "TVXV अंग्रेज़ी वर्णानुक्रम के आधार पर एक निश्चित प्रकार से XZBZ से संबंधित है। उसी प्रकार, HJLJ, LNPN से संबंधित है। उसी तर्क का अनुसरण करते हुए EGIG निम्नलिखित में से किससे संबंधित है?",
+          "optEn": [
+            "IKLK",
+            "ILLP",
+            "IKMK",
+            "IJLK"
+          ],
+          "optHi": [
+            "IKLK",
+            "ILLP",
+            "IKMK",
+            "IJLK"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009790279",
+          "qEn": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern.\nFNS : BJO\nXNH : TJD",
+          "qHi": "वह युग्म चुनिए जो उसी पैटर्न का अनुसरण करता है जिसका अनुसरण नीचे दिए गए दो युग्म-समूह करते हैं। दोनों युग्म एक ही पैटर्न का अनुसरण करते हैं।\nFNS : BJO\nXNH : TJD",
+          "optEn": [
+            "DNS : BLQ",
+            "GOU : CMR",
+            "EOT : ISX",
+            "EOT : AKP"
+          ],
+          "optHi": [
+            "DNS : BLQ",
+            "GOU : CMR",
+            "EOT : ISX",
+            "EOT : AKP"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009590892",
+          "qEn": "14 is related to 392 following a certain logic. Following the same logic, 18 is related to 648. To which of the following is 24 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+          "qHi": "14 एक निश्चित तर्क का अनुसरण करते हुए 392 से संबंधित है। उसी तर्क का अनुसरण करते हुए, 18, 648 से संबंधित है। उसी तर्क का अनुसरण करते हुए 24 निम्नलिखित में से किससे संबंधित है? (नोट: संक्रियाएँ पूरी संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में विभाजित किए बिना। उदाहरण के लिए 13 – 13 पर जोड़ने/घटाने/गुणा करने आदि जैसी संक्रियाएँ की जा सकती हैं। 13 को 1 और 3 में विभाजित करके फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमत नहीं है।)",
+          "optEn": [
+            "1622",
+            "1782",
+            "1842",
+            "1152"
+          ],
+          "optHi": [
+            "1622",
+            "1782",
+            "1842",
+            "1152"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091259478",
+          "qEn": "What should come in place of ? in the given series based on the English alphabetical order?\nTUS RSQ PQO NOM ?",
+          "qHi": "अंग्रेज़ी वर्णानुक्रम के आधार पर दी गई श्रृंखला में ? के स्थान पर क्या आना चाहिए?\nTUS RSQ PQO NOM ?",
+          "optEn": [
+            "LKM",
+            "LMK",
+            "KLM",
+            "KML"
+          ],
+          "optHi": [
+            "LKM",
+            "LMK",
+            "KLM",
+            "KML"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009590779",
+          "qEn": "6 is related to 19 following a certain logic. Following the same logic, 11 is related to 29. To which of the following is 17 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+          "qHi": "6 एक निश्चित तर्क का अनुसरण करते हुए 19 से संबंधित है। उसी तर्क का अनुसरण करते हुए, 11, 29 से संबंधित है। उसी तर्क का अनुसरण करते हुए 17 निम्नलिखित में से किससे संबंधित है? (नोट: संक्रियाएँ पूरी संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में विभाजित किए बिना। उदाहरण के लिए 13 – 13 पर जोड़ने/घटाने/गुणा करने जैसी संक्रियाएँ की जा सकती हैं। 13 को 1 और 3 में विभाजित करके फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमत नहीं है।)",
+          "optEn": [
+            "70",
+            "41",
+            "47",
+            "52"
+          ],
+          "optHi": [
+            "70",
+            "41",
+            "47",
+            "52"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091522524",
+          "qEn": "What will come in the place of ‘?’ in the following equation if ‘+’ and ‘-’ are interchanged and ‘x’ and ‘÷’ are interchanged?\n46 × 8 ÷ 20 - 11 + 33 = ?",
+          "qHi": "यदि ‘+’ और ‘-’ को आपस में बदल दिया जाए तथा ‘×’ और ‘÷’ को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में ‘?’ के स्थान पर क्या आएगा?\n46 × 8 ÷ 20 - 11 + 33 = ?",
+          "optEn": [
+            "93",
+            "95",
+            "91",
+            "94"
+          ],
+          "optHi": [
+            "93",
+            "95",
+            "91",
+            "94"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091483010",
+          "qEn": "Identify the figure given in the options which when put in place of ? will logically complete the series.",
+          "qHi": "विकल्पों में दी गई वह आकृति पहचानिए जिसे ? के स्थान पर रखने पर श्रृंखला तार्किक रूप से पूर्ण होगी।",
+          "optEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optHi": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": "",
+          "img": "images/reasoning1_q19_question.png",
+          "imgEn": "images/reasoning1_q19_question.png",
+          "imgHi": "images/reasoning1_q19_question.png",
+          "optImg": [
+            "images/reasoning1_q19_option1.png",
+            "images/reasoning1_q19_option2.png",
+            "images/reasoning1_q19_option3.png",
+            "images/reasoning1_q19_option4.png"
+          ]
+        },
+        {
+          "qid": "441009590229",
+          "qEn": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on the first number results in the second number. Similarly, certain mathematical operation on the second number results in the third number and so on. Which of the given options follows the same set of operations as in question? (NOTE – A two/three digit number cannot be broken into individual digits for operations e.g. if 37 is followed by 10, the operation cannot be 3+7 as a two-digit number cannot be broken into individual digits.)\n18 – 54 – 79 – 237; 23 – 69 – 94 – 282",
+          "qHi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर एक निश्चित गणितीय संक्रिया से दूसरी संख्या प्राप्त होती है। इसी प्रकार, दूसरी संख्या पर निश्चित गणितीय संक्रिया से तीसरी संख्या प्राप्त होती है और इसी प्रकार आगे भी। दिए गए विकल्पों में से कौन-सा प्रश्न में दी गई संक्रियाओं के उसी समुच्चय का अनुसरण करता है?\n(नोट – दो/तीन अंकों की संख्या को संक्रियाओं के लिए अलग-अलग अंकों में विभाजित नहीं किया जा सकता है, उदाहरण के लिए यदि 37 के बाद 10 आता है, तो संक्रिया 3+7 नहीं हो सकती क्योंकि दो-अंकों की संख्या को अलग-अलग अंकों में विभाजित नहीं किया जा सकता है।)\n18 – 54 – 79 – 237; 23 – 69 – 94 – 282",
+          "optEn": [
+            "14 – 42 – 67 – 201",
+            "12 – 36 – 65 – 195",
+            "20 – 60 – 95 – 285",
+            "28 – 84 – 104 – 312"
+          ],
+          "optHi": [
+            "14 – 42 – 67 – 201",
+            "12 – 36 – 65 – 195",
+            "20 – 60 – 95 – 285",
+            "28 – 84 – 104 – 312"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "General Awareness",
+      "nameHi": "सामान्य जागरूकता",
+      "questions": [
+        {
+          "qid": "4410091545530",
+          "qEn": "What was the main reason behind the Santhal Rebellion of 1855–56?",
+          "qHi": "1855–56 के संथाल विद्रोह का मुख्य कारण क्या था?",
+          "optEn": [
+            "Demand for political representation in British councils",
+            "Protest against railway construction in tribal areas",
+            "Resistance to exploitation by moneylenders and landlords",
+            "Opposition to the introduction of English education"
+          ],
+          "optHi": [
+            "ब्रिटिश परिषदों में राजनीतिक प्रतिनिधित्व की माँग",
+            "जनजातीय क्षेत्रों में रेलवे निर्माण के विरुद्ध विरोध",
+            "महाजनों और ज़मींदारों द्वारा शोषण का प्रतिरोध",
+            "अंग्रेज़ी शिक्षा की शुरुआत का विरोध"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091567371",
+          "qEn": "Which princely state, ruled by Nawab Muhammad Mahabat Khan III, decided to accede to Pakistan after India gained independence in 1947?",
+          "qHi": "नवाब मुहम्मद महाबत खान III द्वारा शासित किस रियासत ने 1947 में भारत की स्वतंत्रता के बाद पाकिस्तान में शामिल होने का निर्णय लिया था?",
+          "optEn": [
+            "Baroda",
+            "Junagadh",
+            "Mysore",
+            "Kashmir"
+          ],
+          "optHi": [
+            "बड़ौदा",
+            "जूनागढ़",
+            "मैसूर",
+            "कश्मीर"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091542994",
+          "qEn": "Which House of the State Legislature is known as the Legislative Assembly and is the popular, directly elected House?",
+          "qHi": "राज्य विधानमंडल के किस सदन को विधान सभा कहा जाता है और वह लोकप्रिय, प्रत्यक्ष रूप से निर्वाचित सदन है?",
+          "optEn": [
+            "Vidhan Sabha",
+            "Vidhan Parishad",
+            "Zila Parishad",
+            "Rajya Sabha"
+          ],
+          "optHi": [
+            "विधान सभा",
+            "विधान परिषद",
+            "ज़िला परिषद",
+            "राज्य सभा"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091537812",
+          "qEn": "Who is the real executive authority in the Union Government and acts as the head of the Council of Ministers?",
+          "qHi": "संघ सरकार में वास्तविक कार्यपालिका प्राधिकारी कौन है और मंत्रिपरिषद का प्रमुख कौन होता है?",
+          "optEn": [
+            "The Prime Minister",
+            "The President of India",
+            "The Vice-President of India",
+            "The Speaker of the Lok Sabha"
+          ],
+          "optHi": [
+            "प्रधानमंत्री",
+            "भारत का राष्ट्रपति",
+            "भारत का उपराष्ट्रपति",
+            "लोक सभा अध्यक्ष"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091543108",
+          "qEn": "Market Equilibrium is achieved when ______.",
+          "qHi": "बाज़ार संतुलन तब प्राप्त होता है जब ______।",
+          "optEn": [
+            "Quantity demanded equals quantity supplied at the prevailing price",
+            "Consumers are willing to pay the highest possible price",
+            "Quantity demanded exceeds quantity supplied at the prevailing price",
+            "Quantity supplied exceeds quantity demanded at the prevailing price"
+          ],
+          "optHi": [
+            "प्रचलित कीमत पर माँगी गई मात्रा आपूर्ति की गई मात्रा के बराबर होती है",
+            "उपभोक्ता सर्वाधिक संभव कीमत देने को तैयार होते हैं",
+            "प्रचलित कीमत पर माँगी गई मात्रा आपूर्ति की गई मात्रा से अधिक होती है",
+            "प्रचलित कीमत पर आपूर्ति की गई मात्रा माँगी गई मात्रा से अधिक होती है"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091581336",
+          "qEn": "How does uneven heating of the Earth’s surface contribute to rainfall patterns?",
+          "qHi": "पृथ्वी की सतह का असमान तापन वर्षा के पैटर्न में कैसे योगदान देता है?",
+          "optEn": [
+            "It creates pressure differences that drive moist winds",
+            "It directly converts water vapour into clouds",
+            "It reduces evaporation from oceans",
+            "It prevents condensation from occurring"
+          ],
+          "optHi": [
+            "यह दाबांतर उत्पन्न करता है जो आर्द्र हवाओं को चलाता है",
+            "यह जलवाष्प को सीधे बादलों में बदल देता है",
+            "यह महासागरों से वाष्पीकरण कम करता है",
+            "यह संघनन होने से रोकता है"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009627335",
+          "qEn": "In what form can a deficit in the current account be represented?",
+          "qHi": "चालू खाते में घाटे को किस रूप में दर्शाया जा सकता है?",
+          "optEn": [
+            "Receipts = 0 = Payments",
+            "Receipts = Payments",
+            "Receipts < Payments",
+            "Receipts > Payments"
+          ],
+          "optHi": [
+            "प्राप्तियाँ = 0 = भुगतान",
+            "प्राप्तियाँ = भुगतान",
+            "प्राप्तियाँ < भुगतान",
+            "प्राप्तियाँ > भुगतान"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091586097",
+          "qEn": "Which geographical characteristic most effectively differentiates the Eastern Coastal Plains from the Western Coastal Plains of India?",
+          "qHi": "कौन-सी भौगोलिक विशेषता भारत के पूर्वी तटीय मैदानों को पश्चिमी तटीय मैदानों से सबसे प्रभावी ढंग से अलग करती है?",
+          "optEn": [
+            "The eastern coast is wider and shaped by extensive deltaic formations",
+            "The eastern coast is fragmented and discontinuous",
+            "The western coast is primarily influenced by river deposition",
+            "The western coast occupies a larger surface area"
+          ],
+          "optHi": [
+            "पूर्वी तट अधिक चौड़ा है और विस्तृत डेल्टाई संरचनाओं द्वारा बना है",
+            "पूर्वी तट खंडित और असंतत है",
+            "पश्चिमी तट मुख्य रूप से नदी निक्षेपण से प्रभावित है",
+            "पश्चिमी तट अधिक बड़े क्षेत्रफल को घेरता है"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091535765",
+          "qEn": "The pre-monsoon showers called ‘Mango showers’ are seen in which of the following states in India?",
+          "qHi": "'आम्र वर्षा' (Mango showers) नामक मानसून-पूर्व वर्षा भारत के निम्नलिखित में से किस राज्य में देखी जाती है?",
+          "optEn": [
+            "Jammu and Kashmir",
+            "Sikkim",
+            "Gujarat",
+            "Kerala"
+          ],
+          "optHi": [
+            "जम्मू और कश्मीर",
+            "सिक्किम",
+            "गुजरात",
+            "केरल"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091543056",
+          "qEn": "Which of the following is a key component used to calculate the Human Development Index (HDI), demonstrating the link between growth and people's well-being?",
+          "qHi": "निम्नलिखित में से कौन-सा मानव विकास सूचकांक (HDI) की गणना में प्रयुक्त एक प्रमुख घटक है, जो विकास और लोगों के कल्याण के बीच संबंध को दर्शाता है?",
+          "optEn": [
+            "Literacy rate of the adult population",
+            "Average years of schooling",
+            "Gross National Income (GNI) per capita",
+            "Life expectancy at birth"
+          ],
+          "optHi": [
+            "वयस्क जनसंख्या की साक्षरता दर",
+            "स्कूली शिक्षा के औसत वर्ष",
+            "प्रति व्यक्ति सकल राष्ट्रीय आय (GNI)",
+            "जन्म के समय जीवन प्रत्याशा"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091545699",
+          "qEn": "The Sannyasi–Fakir Rebellion began soon after which major event in Bengal?",
+          "qHi": "संन्यासी–फ़कीर विद्रोह बंगाल में किस प्रमुख घटना के शीघ्र बाद शुरू हुआ?",
+          "optEn": [
+            "Permanent Settlement of 1793",
+            "Great flood of 1765",
+            "Famine of 1770",
+            "Palashi Battle of 1757"
+          ],
+          "optHi": [
+            "1793 का स्थायी बंदोबस्त",
+            "1765 की महाबाढ़",
+            "1770 का अकाल",
+            "1757 का पलाशी युद्ध"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091540808",
+          "qEn": "The President of India can seek the opinion of the Supreme Court on any question of law or fact of public importance. This power is known as the Supreme Court's _______.",
+          "qHi": "भारत का राष्ट्रपति सार्वजनिक महत्व के विधि या तथ्य के किसी प्रश्न पर सर्वोच्च न्यायालय की राय ले सकता है। इस शक्ति को सर्वोच्च न्यायालय का _______ कहा जाता है।",
+          "optEn": [
+            "Writ Jurisdiction",
+            "Appellate Jurisdiction",
+            "Advisory Jurisdiction",
+            "Review Jurisdiction"
+          ],
+          "optHi": [
+            "रिट क्षेत्राधिकार",
+            "अपील क्षेत्राधिकार",
+            "सलाहकारी क्षेत्राधिकार",
+            "पुनर्विलोकन क्षेत्राधिकार"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091537744",
+          "qEn": "The six Fundamental Rights guaranteed to the citizens are enshrined in which part of the Indian Constitution?",
+          "qHi": "नागरिकों को गारंटीकृत छह मौलिक अधिकार भारतीय संविधान के किस भाग में निहित हैं?",
+          "optEn": [
+            "Part I",
+            "Part IV",
+            "Part III",
+            "Part II"
+          ],
+          "optHi": [
+            "भाग I",
+            "भाग IV",
+            "भाग III",
+            "भाग II"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091540746",
+          "qEn": "Which of the following statements is correct about the decision of a Lok Adalat?",
+          "qHi": "लोक अदालत के निर्णय के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+          "optEn": [
+            "It is binding only when confirmed by the Supreme Court.",
+            "If a party is dissatisfied, its decision can be challenged in the High Court.",
+            "The decision is advisory and not legally binding.",
+            "It is final and legally binding on all parties like a decree of a civil court."
+          ],
+          "optHi": [
+            "यह तभी बाध्यकारी होता है जब सर्वोच्च न्यायालय द्वारा इसकी पुष्टि की जाती है।",
+            "यदि कोई पक्ष असंतुष्ट है, तो इसके फ़ैसले को उच्च न्यायालय में चुनौती दी जा सकती है।",
+            "निर्णय सलाहकारी होता है और कानूनी रूप से बाध्यकारी नहीं होता है।",
+            "यह अंतिम होता है और दीवानी अदालत के फ़ैसले की तरह सभी पक्षों पर कानूनी रूप से बाध्यकारी होता है।"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091540187",
+          "qEn": "What was the primary purpose of the English East India Company when it was formed?",
+          "qHi": "जब इंग्लिश ईस्ट इंडिया कंपनी का गठन हुआ था, तब उसका प्राथमिक उद्देश्य क्या था?",
+          "optEn": [
+            "To establish political rule in India",
+            "To defeat the Mughal Empire",
+            "To promote trade with the East",
+            "To spread Christianity"
+          ],
+          "optHi": [
+            "भारत में राजनीतिक शासन स्थापित करना",
+            "मुग़ल साम्राज्य को पराजित करना",
+            "पूर्व के साथ व्यापार को बढ़ावा देना",
+            "ईसाई धर्म का प्रसार करना"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091540103",
+          "qEn": "Who was the first European to reach India by an all-sea route?",
+          "qHi": "पूर्णतः समुद्री मार्ग से भारत पहुँचने वाला पहला यूरोपीय कौन था?",
+          "optEn": [
+            "Ferdinand Magellan",
+            "Pedro Álvares Cabral",
+            "Vasco da Gama",
+            "Christopher Columbus"
+          ],
+          "optHi": [
+            "फर्डिनेंड मैगेलन",
+            "पेड्रो अल्वारेस कैब्राल",
+            "वास्को दा गामा",
+            "क्रिस्टोफ़र कोलंबस"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009627461",
+          "qEn": "Which of the following is the role of exchange rate in an open economy?",
+          "qHi": "निम्नलिखित में से खुली अर्थव्यवस्था में विनिमय दर की भूमिका क्या है?",
+          "optEn": [
+            "Regulating the government spending",
+            "Influencing the international trade and capital flows",
+            "Controlling the interest rates",
+            "Determining the rate of inflation"
+          ],
+          "optHi": [
+            "सरकारी व्यय को विनियमित करना",
+            "अंतरराष्ट्रीय व्यापार और पूँजी प्रवाह को प्रभावित करना",
+            "ब्याज दरों को नियंत्रित करना",
+            "मुद्रास्फीति की दर निर्धारित करना"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091587258",
+          "qEn": "Which indicator best reflects the educational attainment of a population aged seven years and above in India?",
+          "qHi": "कौन-सा संकेतक भारत में सात वर्ष और उससे अधिक आयु की जनसंख्या की शैक्षिक उपलब्धि को सबसे अच्छी तरह दर्शाता है?",
+          "optEn": [
+            "Population density",
+            "Literacy rate",
+            "Gross enrolment ratio",
+            "Dependency ratio"
+          ],
+          "optHi": [
+            "जनसंख्या घनत्व",
+            "साक्षरता दर",
+            "सकल नामांकन अनुपात",
+            "निर्भरता अनुपात"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091543040",
+          "qEn": "What was the most significant change introduced by the 1991 economic reforms regarding the Industrial Sector?",
+          "qHi": "औद्योगिक क्षेत्र के संबंध में 1991 के आर्थिक सुधारों द्वारा शुरू किया गया सबसे महत्वपूर्ण परिवर्तन क्या था?",
+          "optEn": [
+            "Permanent ban on all private investment in the economy.",
+            "Abolition of Industrial Licensing for most industries.",
+            "Complete government control over all industries.",
+            "Mandatory nationalization of all foreign companies."
+          ],
+          "optHi": [
+            "अर्थव्यवस्था में सभी निजी निवेश पर स्थायी प्रतिबंध।",
+            "अधिकांश उद्योगों के लिए औद्योगिक लाइसेंसिंग का उन्मूलन।",
+            "सभी उद्योगों पर पूर्ण सरकारी नियंत्रण।",
+            "सभी विदेशी कंपनियों का अनिवार्य राष्ट्रीयकरण।"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091584152",
+          "qEn": "Which geographical feature most distinctly characterises the Malabar Coast of India?",
+          "qHi": "कौन-सी भौगोलिक विशेषता भारत के मालाबार तट को सबसे विशिष्ट रूप से चिह्नित करती है?",
+          "optEn": [
+            "Backwaters and lagoons",
+            "Fjords",
+            "Glacial valleys",
+            "Barchans"
+          ],
+          "optHi": [
+            "पश्चजल (बैकवाटर) और लैगून",
+            "फ़्योर्ड",
+            "हिमनदीय घाटियाँ",
+            "बरखान"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "General Awareness1",
+      "nameHi": "सामान्य जागरूकता1",
+      "questions": [
+        {
+          "qid": "4410091533589",
+          "qEn": "Ministry of Youth Affairs and Sports aims to play a crucial role in youth development and sports promotion, aiming to steer the nation towards ______________.",
+          "qHi": "युवा कार्यक्रम और खेल मंत्रालय युवाओं के विकास और खेल प्रोत्साहन में महत्वपूर्ण भूमिका निभाने का लक्ष्य रखता है, जिसका उद्देश्य देश को ______________ की ओर ले जाना है।",
+          "optEn": [
+            "Digital India 2045",
+            "Skill India 2050",
+            "Viksit Bharat by 2047",
+            "Make in India 2035"
+          ],
+          "optHi": [
+            "डिजिटल इंडिया 2045",
+            "स्किल इंडिया 2050",
+            "2047 तक विकसित भारत",
+            "मेक इन इंडिया 2035"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091543712",
+          "qEn": "Cream obtained from milk is primarily rich in which component?",
+          "qHi": "दूध से प्राप्त क्रीम मुख्य रूप से किस घटक से भरपूर होती है?",
+          "optEn": [
+            "Milk sugar",
+            "Milk proteins",
+            "Milk fat",
+            "Milk minerals"
+          ],
+          "optHi": [
+            "दुग्ध शर्करा",
+            "दुग्ध प्रोटीन",
+            "दुग्ध वसा",
+            "दुग्ध खनिज"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091580672",
+          "qEn": "According to the Periodic Labour Force Survey (PLFS) monthly estimates for August 2025, which of the following trends was observed at the all-India level between June and August 2025?",
+          "qHi": "आवधिक श्रम बल सर्वेक्षण (PLFS) के अगस्त 2025 के मासिक अनुमानों के अनुसार, जून और अगस्त 2025 के बीच अखिल भारतीय स्तर पर निम्नलिखित में से कौन-सी प्रवृत्ति देखी गई?",
+          "optEn": [
+            "Both the Labour Force Participation Rate (LFPR) and the Worker Population Ratio (WPR) increased",
+            "Both the Labour Force Participation Rate (LFPR) and the Worker Population Ratio (WPR) declined",
+            "The Labour Force Participation Rate (LFPR) increased while the Worker Population Ratio (WPR) declined",
+            "The Worker Population Ratio (WPR) grew, and the Labor Force Participation Rate (LFPR) stayed unchanged"
+          ],
+          "optHi": [
+            "श्रम बल भागीदारी दर (LFPR) और श्रमिक जनसंख्या अनुपात (WPR) दोनों में वृद्धि हुई",
+            "श्रम बल भागीदारी दर (LFPR) और श्रमिक जनसंख्या अनुपात (WPR) दोनों में कमी आई",
+            "श्रम बल भागीदारी दर (LFPR) में वृद्धि हुई जबकि श्रमिक जनसंख्या अनुपात (WPR) में कमी आई",
+            "श्रमिक जनसंख्या अनुपात (WPR) में वृद्धि हुई, और श्रम बल भागीदारी दर (LFPR) अपरिवर्तित रही"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009608126",
+          "qEn": "Who is the youngest recipient of Grammy awards, from India, till 2023?",
+          "qHi": "2023 तक भारत से ग्रैमी पुरस्कारों के सबसे युवा प्राप्तकर्ता कौन हैं?",
+          "optEn": [
+            "Zubin Mehta",
+            "Rickey Kej",
+            "Tanvi Shah",
+            "T.M. Krishna"
+          ],
+          "optHi": [
+            "जुबिन मेहता",
+            "रिकी केज",
+            "तन्वी शाह",
+            "टी.एम. कृष्णा"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "44100985335",
+          "qEn": "Which of the following statements is INCORRECT regarding fats?",
+          "qHi": "वसा के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+          "optEn": [
+            "Cholesterol is the source of derived lipid.",
+            "Fats and oils are concentrated sources of energy.",
+            "Triglycerides are the source of compound lipid.",
+            "Fats are substances that our body stores for future use."
+          ],
+          "optHi": [
+            "कोलेस्ट्रॉल व्युत्पन्न लिपिड का स्रोत है।",
+            "वसा और तेल ऊर्जा के संकेंद्रित स्रोत हैं।",
+            "ट्राइग्लिसराइड्स यौगिक लिपिड का स्रोत हैं।",
+            "वसा वे पदार्थ हैं जिन्हें हमारा शरीर भविष्य के उपयोग के लिए संग्रहित करता है।"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533347",
+          "qEn": "Who is appointed as the New Chairman of the Insurance Regulatory and Development Authority of India in July 2025?",
+          "qHi": "जुलाई 2025 में भारतीय बीमा नियामक और विकास प्राधिकरण के नए अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+          "optEn": [
+            "Shri Pramod Kumar Arora",
+            "Shri Ajay Seth",
+            "Smt Shalini Pandit",
+            "Shri Debasish Panda"
+          ],
+          "optHi": [
+            "श्री प्रमोद कुमार अरोड़ा",
+            "श्री अजय सेठ",
+            "श्रीमती शालिनी पंडित",
+            "श्री देबाशीष पांडा"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091580767",
+          "qEn": "In which field event did Kenya’s Faith Kipyegon set a world record at the Wanda Diamond League meeting in Eugene in July 2025?",
+          "qHi": "जुलाई 2025 में यूजीन में वांडा डायमंड लीग बैठक में केन्या की फेथ किपयेगोन ने किस स्पर्धा में विश्व रिकॉर्ड बनाया?",
+          "optEn": [
+            "5000 m",
+            "2000 m",
+            "1500 m",
+            "800 m"
+          ],
+          "optHi": [
+            "5000 मीटर",
+            "2000 मीटर",
+            "1500 मीटर",
+            "800 मीटर"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533939",
+          "qEn": "Which Bill prohibits harmful online money gaming services, advertisements, and financial transactions related to them?",
+          "qHi": "कौन-सा विधेयक हानिकारक ऑनलाइन मनी गेमिंग सेवाओं, विज्ञापनों और उनसे संबंधित वित्तीय लेनदेन पर प्रतिबंध लगाता है?",
+          "optEn": [
+            "The National Digital Betting and Games Bill, 2025",
+            "Promotion and Regulation of Online Gaming Bill, 2025",
+            "The Digital Gaming and Betting Prohibition Bill, 2025",
+            "The Online Gambling Control Bill, 2025"
+          ],
+          "optHi": [
+            "राष्ट्रीय डिजिटल सट्टेबाजी और खेल विधेयक, 2025",
+            "ऑनलाइन गेमिंग संवर्धन और विनियमन विधेयक, 2025",
+            "डिजिटल गेमिंग और सट्टेबाजी निषेध विधेयक, 2025",
+            "ऑनलाइन जुआ नियंत्रण विधेयक, 2025"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009625635",
+          "qEn": "Elements in the same Group (vertical column) of the periodic table share similar properties because they have the same number of _______.",
+          "qHi": "आवर्त सारणी के एक ही समूह (ऊर्ध्वाधर स्तंभ) के तत्वों के गुण समान होते हैं क्योंकि उनमें _______ की संख्या समान होती है।",
+          "optEn": [
+            "Neutrons",
+            "Valence electrons",
+            "Protons",
+            "Total electrons"
+          ],
+          "optHi": [
+            "न्यूट्रॉन",
+            "संयोजकता इलेक्ट्रॉन",
+            "प्रोटॉन",
+            "कुल इलेक्ट्रॉन"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533903",
+          "qEn": "Who was appointed as the 53rd Chief Justice of India?",
+          "qHi": "भारत के 53वें मुख्य न्यायाधीश के रूप में किसे नियुक्त किया गया?",
+          "optEn": [
+            "Justice Surya Kant",
+            "Justice Dhananjaya Y Chandrachud",
+            "Justice Sanjiv Khanna",
+            "Justice BV Nagarathna"
+          ],
+          "optHi": [
+            "न्यायमूर्ति सूर्यकांत",
+            "न्यायमूर्ति धनंजय वाई चंद्रचूड़",
+            "न्यायमूर्ति संजीव खन्ना",
+            "न्यायमूर्ति बी.वी. नागरत्ना"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533368",
+          "qEn": "Who was appointed as the Chief Executive Officer of Coal India Limited (CIL) in December 2025?",
+          "qHi": "दिसंबर 2025 में कोल इंडिया लिमिटेड (CIL) के मुख्य कार्यकारी अधिकारी के रूप में किसे नियुक्त किया गया?",
+          "optEn": [
+            "Dr Rajiv Mani",
+            "B Sairam",
+            "Dheeraj Mittal",
+            "B.P. Dubey"
+          ],
+          "optHi": [
+            "डॉ. राजीव मणि",
+            "बी साईराम",
+            "धीरज मित्तल",
+            "बी.पी. दुबे"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533876",
+          "qEn": "Amid fresh turmoil in Bangladesh and persistent threat from China in 2025, India has strengthened its eastern defences with three new garrisons for:",
+          "qHi": "2025 में बांग्लादेश में नए उथल-पुथल और चीन से लगातार खतरे के बीच, भारत ने तीन नई सैन्य छावनियों के साथ अपनी पूर्वी सुरक्षा को मजबूत किया है:",
+          "optEn": [
+            "Palk Strait",
+            "Deesa Sector",
+            "Siliguri Corridor",
+            "Ladakh Plateau"
+          ],
+          "optHi": [
+            "पाक जलडमरूमध्य",
+            "डीसा सेक्टर",
+            "सिलीगुड़ी कॉरिडोर",
+            "लद्दाख पठार"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091580754",
+          "qEn": "At the 2025 World Economic Forum, which former footballer was honoured with a Crystal Award for humanitarian work?",
+          "qHi": "2025 के विश्व आर्थिक मंच में, किस पूर्व फुटबॉलर को मानवीय कार्य के लिए क्रिस्टल पुरस्कार से सम्मानित किया गया?",
+          "optEn": [
+            "Clarence Seedorf",
+            "Zinedine Zidane",
+            "David Beckham",
+            "Ronaldo Nazário"
+          ],
+          "optHi": [
+            "क्लेरेंस सीडॉर्फ",
+            "जिनेदिन जिदान",
+            "डेविड बेकहम",
+            "रोनाल्डो नाज़ारियो"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091543149",
+          "qEn": "Indian Classical Music is broadly divided into two main systems. The system that developed primarily in the Southern states of India is known as _____.",
+          "qHi": "भारतीय शास्त्रीय संगीत मोटे तौर पर दो मुख्य प्रणालियों में विभाजित है। मुख्य रूप से भारत के दक्षिणी राज्यों में विकसित हुई प्रणाली को _____ के रूप में जाना जाता है।",
+          "optEn": [
+            "Hindustani Sangeet",
+            "Dhrupad Sangeet",
+            "Carnatic Sangeet",
+            "Gharana Sangeet"
+          ],
+          "optHi": [
+            "हिंदुस्तानी संगीत",
+            "ध्रुपद संगीत",
+            "कर्नाटक संगीत",
+            "घराना संगीत"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533441",
+          "qEn": "Which of the following films received the Best Feature Film award in the 71st National Film Awards 2025?",
+          "qHi": "71वें राष्ट्रीय फिल्म पुरस्कार 2025 में निम्नलिखित में से किस फिल्म को सर्वश्रेष्ठ फीचर फिल्म का पुरस्कार मिला?",
+          "optEn": [
+            "Major Dhan Singh Thapa",
+            "Jawan",
+            "Mrs. Chatterjee v/s Norway.",
+            "12th Fail"
+          ],
+          "optHi": [
+            "मेजर धन सिंह थापा",
+            "जवान",
+            "मिसेज चटर्जी वर्सेज नॉर्वे।",
+            "12th Fail"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091580653",
+          "qEn": "According to the World Bank’s 2025 report (data for 2022–23), India’s income inequality as measured by the Gini coefficient was approximately:",
+          "qHi": "विश्व बैंक की 2025 रिपोर्ट (2022–23 के आंकड़े) के अनुसार, गिनी गुणांक द्वारा मापी गई भारत की आय असमानता लगभग थी:",
+          "optEn": [
+            "30.5",
+            "38.0",
+            "25.5",
+            "23.0"
+          ],
+          "optHi": [
+            "30.5",
+            "38.0",
+            "25.5",
+            "23.0"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009607860",
+          "qEn": "Pranav Ramji is a famous ______ player.",
+          "qHi": "प्रणव रामजी प्रसिद्ध ______ वादक हैं।",
+          "optEn": [
+            "flute",
+            "sarod",
+            "harmonium",
+            "tabla"
+          ],
+          "optHi": [
+            "बांसुरी",
+            "सरोद",
+            "हारमोनियम",
+            "तबला"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533189",
+          "qEn": "Which regions will start their census earlier on 1 October 2026?",
+          "qHi": "कौन-से क्षेत्र 1 अक्टूबर 2026 को अपनी जनगणना पहले शुरू करेंगे?",
+          "optEn": [
+            "Ladakh, Jammu & Kashmir, Himachal Pradesh and Uttarakhand",
+            "Odisha, Manipur, Haryana and West Bengal",
+            "Kerala, Tamil Nadu, Punjab and Rajasthan",
+            "Karnataka, Maharashtra and Gujarat"
+          ],
+          "optHi": [
+            "लद्दाख, जम्मू और कश्मीर, हिमाचल प्रदेश और उत्तराखंड",
+            "ओडिशा, मणिपुर, हरियाणा और पश्चिम बंगाल",
+            "केरल, तमिलनाडु, पंजाब और राजस्थान",
+            "कर्नाटक, महाराष्ट्र और गुजरात"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091533245",
+          "qEn": "In which of the following states did Indian archaeologists unearth 15 rare 10th– 11th century idols in September 2025?",
+          "qHi": "सितंबर 2025 में भारतीय पुरातत्वविदों ने निम्नलिखित में से किस राज्य में 10वीं–11वीं शताब्दी की 15 दुर्लभ मूर्तियाँ खोजीं?",
+          "optEn": [
+            "Telangana",
+            "Odisha",
+            "Gujarat",
+            "Madhya Pradesh"
+          ],
+          "optHi": [
+            "तेलंगाना",
+            "ओडिशा",
+            "गुजरात",
+            "मध्य प्रदेश"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091570888",
+          "qEn": "What was the theme of the “D.E.S.I.G.N. for BioE3 Challenge” launched by the Ministry of Science & Technology in December 2025?",
+          "qHi": "दिसंबर 2025 में विज्ञान और प्रौद्योगिकी मंत्रालय द्वारा शुरू की गई “D.E.S.I.G.N. for BioE3 Challenge” की थीम क्या थी?",
+          "optEn": [
+            "Young Scientists Driving India’s Biofuture",
+            "Innovation for Sustainable Bioeconomy Growth",
+            "Empowering Youth to Solve Critical Issues of their TIMES",
+            "Startups Driving India’s Bio-Industrial Revolution"
+          ],
+          "optHi": [
+            "युवा वैज्ञानिक भारत के जैव-भविष्य को आगे बढ़ा रहे हैं",
+            "सतत जैव-अर्थव्यवस्था वृद्धि के लिए नवाचार",
+            "युवाओं को अपने समय (TIMES) के महत्वपूर्ण मुद्दों को हल करने के लिए सशक्त बनाना",
+            "स्टार्टअप भारत की जैव-औद्योगिक क्रांति को आगे बढ़ा रहे हैं"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "Arithmetical and Numerical Ability",
+      "nameHi": "अंकगणितीय और संख्यात्मक योग्यता",
+      "questions": [
+        {
+          "qid": "4410091556526",
+          "qEn": "If P is a single digit number such that 6972P455 is divisible by 11, then the value of P is:",
+          "qHi": "यदि P एक अंकीय संख्या है कि 6972P455, 11 से विभाज्य है, तो P का मान है:",
+          "optEn": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "optHi": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009852981",
+          "qEn": "Find the simple interest (in ₹) on ₹3000 as a sum borrowed at 6% per year rate of interest for 2 years.",
+          "qHi": "₹3000 की उधार ली गई राशि पर 6% वार्षिक ब्याज दर से 2 वर्षों का साधारण ब्याज (₹ में) ज्ञात कीजिए।",
+          "optEn": [
+            "360",
+            "400",
+            "320",
+            "300"
+          ],
+          "optHi": [
+            "360",
+            "400",
+            "320",
+            "300"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091511139",
+          "qEn": "The simplified value of $48 \\div 4 \\times 3 - (6 + 2^2)$ is:",
+          "qHi": "$48 \\div 4 \\times 3 - (6 + 2^2)$ का सरलीकृत मान है:",
+          "optEn": [
+            "38",
+            "28",
+            "84",
+            "26"
+          ],
+          "optHi": [
+            "38",
+            "28",
+            "84",
+            "26"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009897677",
+          "qEn": "The cost of a sofa set increased from ₹18,200 to ₹19,600. Calculate the percentage increase (rounded off to two decimal places).",
+          "qHi": "एक सोफा सेट की कीमत ₹18,200 से बढ़कर ₹19,600 हो गई। प्रतिशत वृद्धि की गणना कीजिए (दो दशमलव स्थानों तक पूर्णांकित)।",
+          "optEn": [
+            "7.69%",
+            "8.99%",
+            "8.69%",
+            "7.99%"
+          ],
+          "optHi": [
+            "7.69%",
+            "8.99%",
+            "8.69%",
+            "7.99%"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009857272",
+          "qEn": "In a test, B got 52 marks while A got 80 marks, out of 105 maximum marks. What percentage of A's marks was B's marks?",
+          "qHi": "एक परीक्षा में, अधिकतम 105 अंकों में से B को 52 अंक मिले जबकि A को 80 अंक मिले। B के अंक, A के अंकों के कितने प्रतिशत थे?",
+          "optEn": [
+            "65%",
+            "76.19%",
+            "153.85%",
+            "105%"
+          ],
+          "optHi": [
+            "65%",
+            "76.19%",
+            "153.85%",
+            "105%"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009575778",
+          "qEn": "Simplify: $\\frac{\\sqrt[3]{2744}}{\\sqrt[4]{256}} \\times \\frac{2}{42} \\times 108$",
+          "qHi": "सरल कीजिए: $\\frac{\\sqrt[3]{2744}}{\\sqrt[4]{256}} \\times \\frac{2}{42} \\times 108$",
+          "optEn": [
+            "23",
+            "24",
+            "18",
+            "26"
+          ],
+          "optHi": [
+            "23",
+            "24",
+            "18",
+            "26"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009571903",
+          "qEn": "Sankalp invested some money in HDFC at 8% per annum rate of interest. What would be the corresponding simple interest (in ₹) if after 2 years, Sankalp got ₹286 as compound interest, considering annual compounding?",
+          "qHi": "संकल्प ने HDFC में 8% वार्षिक ब्याज दर पर कुछ राशि निवेश की। यदि 2 वर्षों के बाद संकल्प को वार्षिक चक्रवृद्धि मानते हुए ₹286 चक्रवृद्धि ब्याज मिला, तो संगत साधारण ब्याज (₹ में) कितना होगा?",
+          "optEn": [
+            "275",
+            "285",
+            "290",
+            "270"
+          ],
+          "optHi": [
+            "275",
+            "285",
+            "290",
+            "270"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091523506",
+          "qEn": "The average expenditure of a teacher for the first four months of a year is ₹12,500 and for the next eight months it is ₹14,000. She saves ₹18,000 during the year. Find her average monthly income.",
+          "qHi": "एक शिक्षिका का वर्ष के पहले चार महीनों का औसत व्यय ₹12,500 है और अगले आठ महीनों का ₹14,000 है। वह वर्ष के दौरान ₹18,000 बचाती है। उसकी औसत मासिक आय ज्ञात कीजिए।",
+          "optEn": [
+            "₹15,000",
+            "₹18,500",
+            "₹16,250",
+            "₹14,800"
+          ],
+          "optHi": [
+            "₹15,000",
+            "₹18,500",
+            "₹16,250",
+            "₹14,800"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091523741",
+          "qEn": "The following pie chart gives the expenditure per month of a family across different categories in terms of degrees. If the total amount spent in a month is ₹56,160, find the total amount spent by the family on housing loan and utilities together.",
+          "qHi": "निम्नलिखित पाई चार्ट विभिन्न श्रेणियों में एक परिवार के प्रति माह व्यय को डिग्री में दर्शाता है। यदि एक माह में कुल खर्च की गई राशि ₹56,160 है, तो परिवार द्वारा आवास ऋण और उपयोगिताओं पर मिलाकर खर्च की गई कुल राशि ज्ञात कीजिए।",
+          "optEn": [
+            "₹21,622",
+            "₹18,096",
+            "₹16,787",
+            "₹15,520"
+          ],
+          "optHi": [
+            "₹21,622",
+            "₹18,096",
+            "₹16,787",
+            "₹15,520"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": "",
+          "img": "images/maths_q9_question.png",
+          "imgEn": "images/maths_q9_question.png",
+          "imgHi": "images/maths_q9_question.png"
+        },
+        {
+          "qid": "4410091523507",
+          "qEn": "The average number of visitors to a museum on Sundays is 2430, and on other days is 870. Find the average number of visitors per day in a 30-day month beginning with a Sunday.",
+          "qHi": "एक संग्रहालय में रविवारों को आगंतुकों की औसत संख्या 2430 है, और अन्य दिनों में 870 है। रविवार से शुरू होने वाले 30-दिन के महीने में प्रति दिन आगंतुकों की औसत संख्या ज्ञात कीजिए।",
+          "optEn": [
+            "1070",
+            "950",
+            "2200",
+            "1130"
+          ],
+          "optHi": [
+            "1070",
+            "950",
+            "2200",
+            "1130"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091523515",
+          "qEn": "A juice shop has two barrels of thick mango milk shake. The first contains 25% mango juice and the rest milk. The second contains 50% mango juice. How much milk shake should the vendor mix from each of the containers so as to get 14 liters of milk shake such that the ratio of mango juice to milk is 3 : 5?",
+          "qHi": "एक जूस की दुकान में गाढ़े आम के मिल्क शेक के दो बैरल हैं। पहले में 25% आम का रस और शेष दूध है। दूसरे में 50% आम का रस है। विक्रेता को प्रत्येक पात्र से कितना मिल्क शेक मिलाना चाहिए ताकि 14 लीटर मिल्क शेक मिले जिसमें आम के रस और दूध का अनुपात 3 : 5 हो?",
+          "optEn": [
+            "10 liters, 4 liters",
+            "6 liters, 8 liters",
+            "8 liters, 6 liters",
+            "7 liters, 7 liters"
+          ],
+          "optHi": [
+            "10 लीटर, 4 लीटर",
+            "6 लीटर, 8 लीटर",
+            "8 लीटर, 6 लीटर",
+            "7 लीटर, 7 लीटर"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009894761",
+          "qEn": "A vessel is completely filled with liquid A, out of which 11 litres of liquid A are drawn and is then filled with liquid B. This operation is performed three more times. The ratio of the quantity of liquid A now left in the vessel to that of liquid B is 81 : 175. What was the initial volume (in litres) of liquid A?",
+          "qHi": "एक पात्र पूरी तरह द्रव A से भरा है, जिसमें से 11 लीटर द्रव A निकाला जाता है और फिर द्रव B से भर दिया जाता है। यह प्रक्रिया तीन बार और की जाती है। पात्र में अब बचे द्रव A की मात्रा और द्रव B की मात्रा का अनुपात 81 : 175 है। द्रव A का प्रारंभिक आयतन (लीटर में) कितना था?",
+          "optEn": [
+            "41",
+            "36",
+            "44",
+            "34"
+          ],
+          "optHi": [
+            "41",
+            "36",
+            "44",
+            "34"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091498206",
+          "qEn": "The value of $\\sqrt[3]{1728} + 4 \\times 5 - 2^3$ is:",
+          "qHi": "$\\sqrt[3]{1728} + 4 \\times 5 - 2^3$ का मान है:",
+          "optEn": [
+            "20",
+            "34",
+            "24",
+            "30"
+          ],
+          "optHi": [
+            "20",
+            "34",
+            "24",
+            "30"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091524917",
+          "qEn": "If 42P456721Q is divisible by 88, find the values of P and Q, respectively.",
+          "qHi": "यदि 42P456721Q, 88 से विभाज्य है, तो क्रमशः P और Q के मान ज्ञात कीजिए।",
+          "optEn": [
+            "3,0",
+            "2,7",
+            "3,6",
+            "6,1"
+          ],
+          "optHi": [
+            "3,0",
+            "2,7",
+            "3,6",
+            "6,1"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091525205",
+          "qEn": "Simplify the following expression and find the value of y. $5^{4y-1}+25^{2y}=5^{(y-1)/2}+5^{(y+1)/2}$",
+          "qHi": "निम्नलिखित व्यंजक को सरल कीजिए और y का मान ज्ञात कीजिए। $5^{4y-1}+25^{2y}=5^{(y-1)/2}+5^{(y+1)/2}$",
+          "optEn": [
+            "$\\frac{1}{7}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{5}$",
+            "$\\frac{1}{6}$"
+          ],
+          "optHi": [
+            "$\\frac{1}{7}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{5}$",
+            "$\\frac{1}{6}$"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091525092",
+          "qEn": "Find the largest five-digit number which when divided by 5, 8 and 11 leaves a remainder of 4 in each case.",
+          "qHi": "वह सबसे बड़ी पाँच अंकों की संख्या ज्ञात कीजिए जिसे 5, 8 और 11 से विभाजित करने पर प्रत्येक स्थिति में 4 शेष बचता है।",
+          "optEn": [
+            "99884",
+            "99876",
+            "99999",
+            "99994"
+          ],
+          "optHi": [
+            "99884",
+            "99876",
+            "99999",
+            "99994"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009573637",
+          "qEn": "Anand had ₹1,312 with him. He divided this amount between his sons, Anil and Ashok, and asked them to invest their respective shares at a rate of interest of 5% per annum, compounded annually. It was observed that Anil and Ashok received equal amounts after 18 years and 19 years, respectively. How much (in ₹) did Anand give to Ashok?",
+          "qHi": "आनंद के पास ₹1,312 थे। उसने यह राशि अपने बेटों, अनिल और अशोक, के बीच बाँटी और उनसे अपने-अपने हिस्से 5% वार्षिक ब्याज दर पर, वार्षिक चक्रवृद्धि के साथ, निवेश करने को कहा। यह देखा गया कि अनिल और अशोक को क्रमशः 18 वर्ष और 19 वर्ष बाद समान राशि मिली। आनंद ने अशोक को कितनी राशि (₹ में) दी?",
+          "optEn": [
+            "772",
+            "640",
+            "672",
+            "490"
+          ],
+          "optHi": [
+            "772",
+            "640",
+            "672",
+            "490"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091556532",
+          "qEn": "How many integers between 12 and 40 are coprime to 27?",
+          "qHi": "12 और 40 के बीच कितने पूर्णांक 27 के सह-अभाज्य हैं?",
+          "optEn": [
+            "18",
+            "17",
+            "15",
+            "19"
+          ],
+          "optHi": [
+            "18",
+            "17",
+            "15",
+            "19"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091556580",
+          "qEn": "The ratio of two numbers is 3:5, and their LCM is 225. What is the difference between these numbers?",
+          "qHi": "दो संख्याओं का अनुपात 3:5 है, और उनका LCM 225 है। इन संख्याओं के बीच अंतर कितना है?",
+          "optEn": [
+            "30",
+            "60",
+            "36",
+            "45"
+          ],
+          "optHi": [
+            "30",
+            "60",
+            "36",
+            "45"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091494184",
+          "qEn": "The following two pie charts show the percentage distribution of the number of employees in a company across five departments in 2020 and 2021. What is the percentage increase in the number of employees in the operations department from 2020 to 2021?",
+          "qHi": "निम्नलिखित दो पाई चार्ट 2020 और 2021 में एक कंपनी के पाँच विभागों में कर्मचारियों की संख्या का प्रतिशत वितरण दर्शाते हैं। 2020 से 2021 तक संचालन (operations) विभाग में कर्मचारियों की संख्या में प्रतिशत वृद्धि कितनी है?",
+          "optEn": [
+            "68%",
+            "55%",
+            "75%",
+            "72%"
+          ],
+          "optHi": [
+            "68%",
+            "55%",
+            "75%",
+            "72%"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": "",
+          "img": "images/maths_q20_question.png",
+          "imgEn": "images/maths_q20_question.png",
+          "imgHi": "images/maths_q20_question.png"
+        }
+      ]
+    },
+    {
+      "name": "Arithmetical and Numerical Ability1",
+      "nameHi": "अंकगणितीय और संख्यात्मक योग्यता1",
+      "questions": [
+        {
+          "qid": "4410091529222",
+          "qEn": "Find the ratio of the third proportional of 60 and 180 and their mean proportional.",
+          "qHi": "60 और 180 के तृतीयानुपाती और उनके मध्यानुपाती का अनुपात ज्ञात कीजिए।",
+          "optEn": [
+            "$6\\sqrt{3}:5$",
+            "$3\\sqrt{3}:1$",
+            "$4:5\\sqrt{2}$",
+            "$1:2\\sqrt{6}$"
+          ],
+          "optHi": [
+            "$6\\sqrt{3}:5$",
+            "$3\\sqrt{3}:1$",
+            "$4:5\\sqrt{2}$",
+            "$1:2\\sqrt{6}$"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091513275",
+          "qEn": "A boat goes 30 km downstream in the same time it takes to go 18 km upstream. If the speed of the stream is 3 km/h, find the speed of the boat in still water.",
+          "qHi": "एक नाव धारा के अनुकूल 30 km उतने ही समय में जाती है जितने समय में वह धारा के प्रतिकूल 18 km जाती है। यदि धारा की गति 3 km/h है, तो स्थिर जल में नाव की गति ज्ञात कीजिए।",
+          "optEn": [
+            "14 km/h",
+            "8 km/h",
+            "10 km/h",
+            "12 km/h"
+          ],
+          "optHi": [
+            "14 km/h",
+            "8 km/h",
+            "10 km/h",
+            "12 km/h"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515902",
+          "qEn": "A solid sphere of radius 7 cm is melted and made into small spherical balls of radius 1 cm each. How many small balls will be formed?",
+          "qHi": "7 cm त्रिज्या के एक ठोस गोले को पिघलाकर 1 cm त्रिज्या वाली छोटी गोलाकार गेंदें बनाई जाती हैं। कितनी छोटी गेंदें बनेंगी?",
+          "optEn": [
+            "343",
+            "49",
+            "240",
+            "147"
+          ],
+          "optHi": [
+            "343",
+            "49",
+            "240",
+            "147"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091566416",
+          "qEn": "Two trains are traveling in opposite directions with speeds of 12 m/s and 9 m/s. If they take 11 seconds to completely cross each other, find the sum of their lengths.",
+          "qHi": "दो रेलगाड़ियाँ विपरीत दिशाओं में 12 m/s और 9 m/s की गति से चल रही हैं। यदि वे एक-दूसरे को पूरी तरह पार करने में 11 सेकंड लेती हैं, तो उनकी लंबाइयों का योग ज्ञात कीजिए।",
+          "optEn": [
+            "241 meters",
+            "220 meters",
+            "231 meters",
+            "242 meters"
+          ],
+          "optHi": [
+            "241 मीटर",
+            "220 मीटर",
+            "231 मीटर",
+            "242 मीटर"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515649",
+          "qEn": "The surface area of a cube with an edge length of 3 cm is:",
+          "qHi": "3 cm कोर-लंबाई वाले घन का पृष्ठीय क्षेत्रफल है:",
+          "optEn": [
+            "64 $cm^2$",
+            "72 $cm^3$",
+            "54 $cm^2$",
+            "48 $cm^2$"
+          ],
+          "optHi": [
+            "64 $cm^2$",
+            "72 $cm^3$",
+            "54 $cm^2$",
+            "48 $cm^2$"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091542472",
+          "qEn": "A solid hemisphere of brass of radius 24 cm is cast into a right circular cone of height 192 cm. Find the radius of the base of the cone.",
+          "qHi": "पीतल के 24 cm त्रिज्या वाले एक ठोस अर्धगोले को 192 cm ऊँचाई वाले एक लम्ब वृत्तीय शंकु में ढाला जाता है। शंकु के आधार की त्रिज्या ज्ञात कीजिए।",
+          "optEn": [
+            "12 cm",
+            "24 cm",
+            "48 cm",
+            "6 cm"
+          ],
+          "optHi": [
+            "12 cm",
+            "24 cm",
+            "48 cm",
+            "6 cm"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091578173",
+          "qEn": "What is the total surface area of a cone whose height to slant height ratio is 3:5 and its curved surface area is $80\\pi\\ cm^2$?",
+          "qHi": "उस शंकु का कुल पृष्ठीय क्षेत्रफल क्या है जिसकी ऊँचाई और तिर्यक ऊँचाई का अनुपात 3:5 है और जिसका वक्र पृष्ठीय क्षेत्रफल $80\\pi\\ cm^2$ है?",
+          "optEn": [
+            "$196\\pi\\ cm^2$",
+            "$168\\pi\\ cm^2$",
+            "$208\\pi\\ cm^2$",
+            "$144\\pi\\ cm^2$"
+          ],
+          "optHi": [
+            "$196\\pi\\ cm^2$",
+            "$168\\pi\\ cm^2$",
+            "$208\\pi\\ cm^2$",
+            "$144\\pi\\ cm^2$"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009577782",
+          "qEn": "A shopkeeper bought six identical mobile phones for a total sum of ₹36,000, and sold two of them for a total price of ₹24,000. Find the percentage of gain made by the shopkeeper in the sale of the two phones.",
+          "qHi": "एक दुकानदार ने कुल ₹36,000 में छह एकसमान मोबाइल फोन खरीदे और उनमें से दो को कुल ₹24,000 में बेच दिया। दो फोन की बिक्री में दुकानदार को हुए लाभ का प्रतिशत ज्ञात कीजिए।",
+          "optEn": [
+            "103%",
+            "97%",
+            "100%",
+            "99%"
+          ],
+          "optHi": [
+            "103%",
+            "97%",
+            "100%",
+            "99%"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091498401",
+          "qEn": "A wholesaler supplies a product with a list price of ₹8,000. He offers a 15% trade discount to a retailer. Additionally, the wholesaler has a special festival scheme that offers a further 10% discount on the already discounted price. What is the final payable amount after both discounts?",
+          "qHi": "एक थोक विक्रेता ₹8,000 अंकित मूल्य वाला उत्पाद आपूर्ति करता है। वह खुदरा विक्रेता को 15% व्यापार छूट देता है। इसके अतिरिक्त, थोक विक्रेता की एक विशेष त्योहार योजना है जो पहले से छूट प्राप्त मूल्य पर और 10% छूट देती है। दोनों छूटों के बाद अंतिम देय राशि क्या है?",
+          "optEn": [
+            "₹6,120",
+            "₹6,480",
+            "₹6,240",
+            "₹6,000"
+          ],
+          "optHi": [
+            "₹6,120",
+            "₹6,480",
+            "₹6,240",
+            "₹6,000"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091498436",
+          "qEn": "Initially, a school library had English and Hindi books in the ratio 7:5. The collection included 1680 English books. Later, after acquiring more English books, the ratio of English to Hindi books changed to 9:5. Determine how many new English books were added to the library.",
+          "qHi": "प्रारंभ में, एक विद्यालय पुस्तकालय में अंग्रेज़ी और हिंदी पुस्तकों का अनुपात 7:5 था। संग्रह में 1680 अंग्रेज़ी पुस्तकें थीं। बाद में, और अंग्रेज़ी पुस्तकें प्राप्त करने के बाद, अंग्रेज़ी और हिंदी पुस्तकों का अनुपात 9:5 हो गया। ज्ञात कीजिए कि पुस्तकालय में कितनी नई अंग्रेज़ी पुस्तकें जोड़ी गईं।",
+          "optEn": [
+            "480",
+            "400",
+            "440",
+            "500"
+          ],
+          "optHi": [
+            "480",
+            "400",
+            "440",
+            "500"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009915760",
+          "qEn": "The list price of a dining table is ₹50,000. It is sold to a retailer after two successive discounts of 14% and 30%. The retailer wants to earn a profit of 33% on his cost after allowing a 24% discount (on its new list price) to the customer. At what price should he list the dining table?",
+          "qHi": "एक डाइनिंग टेबल का अंकित मूल्य ₹50,000 है। इसे 14% और 30% की दो क्रमागत छूटों के बाद एक खुदरा विक्रेता को बेचा जाता है। खुदरा विक्रेता ग्राहक को (इसके नए अंकित मूल्य पर) 24% छूट देने के बाद अपनी लागत पर 33% लाभ कमाना चाहता है। उसे डाइनिंग टेबल का अंकित मूल्य कितना रखना चाहिए?",
+          "optEn": [
+            "₹52,675",
+            "₹52,480",
+            "₹52,683",
+            "₹52,820"
+          ],
+          "optHi": [
+            "₹52,675",
+            "₹52,480",
+            "₹52,683",
+            "₹52,820"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091512984",
+          "qEn": "The ratio of two numbers is 2 : 11. If the difference between them is 81, what is the smaller number?",
+          "qHi": "दो संख्याओं का अनुपात 2 : 11 है। यदि उनके बीच अंतर 81 है, तो छोटी संख्या क्या है?",
+          "optEn": [
+            "17",
+            "18",
+            "16",
+            "15"
+          ],
+          "optHi": [
+            "17",
+            "18",
+            "16",
+            "15"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091514731",
+          "qEn": "Two triangles $\\triangle ABC$ and $\\triangle DEF$ have equal areas; if $\\triangle ABC$ has a base of 12 cm and height of 8 cm, and $\\triangle DEF$ has a base of 16 cm, what is the height of $\\triangle DEF$?",
+          "qHi": "दो त्रिभुजों $\\triangle ABC$ और $\\triangle DEF$ के क्षेत्रफल बराबर हैं; यदि $\\triangle ABC$ का आधार 12 cm और ऊँचाई 8 cm है, और $\\triangle DEF$ का आधार 16 cm है, तो $\\triangle DEF$ की ऊँचाई क्या है?",
+          "optEn": [
+            "5 cm",
+            "6 cm",
+            "4.5 cm",
+            "7 cm"
+          ],
+          "optHi": [
+            "5 cm",
+            "6 cm",
+            "4.5 cm",
+            "7 cm"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009897289",
+          "qEn": "Two taps can fill a cistern in 2 hours and 64 hours respectively. A third tap can empty it in 2 hours. How long (in hours) will it take to fill one-fourth of the empty cistern, if all of them are opened together?",
+          "qHi": "दो नल एक टंकी को क्रमशः 2 घंटे और 64 घंटे में भर सकते हैं। तीसरा नल इसे 2 घंटे में खाली कर सकता है। यदि सभी को एक साथ खोल दिया जाए, तो खाली टंकी का एक-चौथाई भाग भरने में कितना समय (घंटों में) लगेगा?",
+          "optEn": [
+            "16",
+            "32",
+            "48",
+            "64"
+          ],
+          "optHi": [
+            "16",
+            "32",
+            "48",
+            "64"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091498352",
+          "qEn": "A book is sold for ₹550, resulting in a profit equal to 10% of its cost price. What was the cost price?",
+          "qHi": "एक पुस्तक ₹550 में बेची जाती है, जिससे उसके क्रय मूल्य के 10% के बराबर लाभ होता है। क्रय मूल्य क्या था?",
+          "optEn": [
+            "₹490",
+            "₹480",
+            "₹500",
+            "₹510"
+          ],
+          "optHi": [
+            "₹490",
+            "₹480",
+            "₹500",
+            "₹510"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091513034",
+          "qEn": "A and B together can complete a job in 15 days. B alone can complete the same job in 20 days. In how many days can A alone complete the job?",
+          "qHi": "A और B मिलकर एक कार्य 15 दिनों में पूरा कर सकते हैं। B अकेला उसी कार्य को 20 दिनों में पूरा कर सकता है। A अकेला कार्य को कितने दिनों में पूरा कर सकता है?",
+          "optEn": [
+            "65 days",
+            "55 days",
+            "60 days",
+            "50 days"
+          ],
+          "optHi": [
+            "65 दिन",
+            "55 दिन",
+            "60 दिन",
+            "50 दिन"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091540923",
+          "qEn": "Find the area of canvas required to build a conical tent of height 84 cm and floor area 3850 sq. cm. (Take $\\pi = \\frac{22}{7}$)",
+          "qHi": "84 cm ऊँचाई और 3850 वर्ग cm फर्श क्षेत्रफल वाले शंक्वाकार तंबू को बनाने के लिए आवश्यक कैनवास का क्षेत्रफल ज्ञात कीजिए। ($\\pi = \\frac{22}{7}$ लीजिए)",
+          "optEn": [
+            "11.01 $m^2$",
+            "1.001 $m^2$",
+            "1001 $m^2$",
+            "10.11 $m^2$"
+          ],
+          "optHi": [
+            "11.01 $m^2$",
+            "1.001 $m^2$",
+            "1001 $m^2$",
+            "10.11 $m^2$"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009546009",
+          "qEn": "Divide ₹7,700 into three parts in such a way that half of the first part, one-fourth of the second part and one-eighth of the third part are equal. What is the value (in ₹) of the first part?",
+          "qHi": "₹7,700 को तीन भागों में इस प्रकार बाँटिए कि पहले भाग का आधा, दूसरे भाग का एक-चौथाई और तीसरे भाग का एक-आठवाँ भाग बराबर हों। पहले भाग का मान (₹ में) क्या है?",
+          "optEn": [
+            "1,200",
+            "1,100",
+            "1,400",
+            "1,300"
+          ],
+          "optHi": [
+            "1,200",
+            "1,100",
+            "1,400",
+            "1,300"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091566418",
+          "qEn": "A regular pentagon has an area of 300 $cm^2$, and each of its sides measures 12 cm. Find the length of its apothem.",
+          "qHi": "एक सम पंचभुज का क्षेत्रफल 300 $cm^2$ है, और उसकी प्रत्येक भुजा 12 cm है। उसके अंतःत्रिज्या (apothem) की लंबाई ज्ञात कीजिए।",
+          "optEn": [
+            "9 cm",
+            "8 cm",
+            "10 cm",
+            "12 cm"
+          ],
+          "optHi": [
+            "9 cm",
+            "8 cm",
+            "10 cm",
+            "12 cm"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515614",
+          "qEn": "A cuboid has a length of 10 cm, a breadth of 5 cm, and a height of 4 cm. What is its volume?",
+          "qHi": "एक घनाभ की लंबाई 10 cm, चौड़ाई 5 cm और ऊँचाई 4 cm है। इसका आयतन क्या है?",
+          "optEn": [
+            "800 $cm^3$",
+            "200 $cm^3$",
+            "220 $cm^3$",
+            "1000 $cm^3$"
+          ],
+          "optHi": [
+            "800 $cm^3$",
+            "200 $cm^3$",
+            "220 $cm^3$",
+            "1000 $cm^3$"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "English Language and Comprehension",
+      "nameHi": "अंग्रेज़ी भाषा और समझ",
+      "questions": [
+        {
+          "qid": "4410091498164",
+          "qEn": "In the given question, a statement divided into different segments is given. The first segment (A) is fixed. Rearrange the other segments to form a coherent statement. Travelling by train (A) / gives me a chance to watch (P) / along the way (Q) / the changing countryside (R) / and meet new people (S)",
+          "qHi": "In the given question, a statement divided into different segments is given. The first segment (A) is fixed. Rearrange the other segments to form a coherent statement. Travelling by train (A) / gives me a chance to watch (P) / along the way (Q) / the changing countryside (R) / and meet new people (S)",
+          "optEn": [
+            "PRSQ",
+            "SQPR",
+            "SPQR",
+            "PQRS"
+          ],
+          "optHi": [
+            "PRSQ",
+            "SQPR",
+            "SPQR",
+            "PQRS"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091498142",
+          "qEn": "In the given question, a statement divided into different segments is given. The first segment(A) is fixed. Rearrange the other segments to form a coherent statement. Politics in the country(A) / service and truth (P) / of power and promises (Q) / has become a game (R) / rather than (S)",
+          "qHi": "In the given question, a statement divided into different segments is given. The first segment(A) is fixed. Rearrange the other segments to form a coherent statement. Politics in the country(A) / service and truth (P) / of power and promises (Q) / has become a game (R) / rather than (S)",
+          "optEn": [
+            "RQSP",
+            "RSPQ",
+            "PQRS",
+            "SQPR"
+          ],
+          "optHi": [
+            "RQSP",
+            "RSPQ",
+            "PQRS",
+            "SQPR"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091508765",
+          "qEn": "Select the most appropriate option to complete the sentence. We cannot start the class ______ the teacher arrives.",
+          "qHi": "Select the most appropriate option to complete the sentence. We cannot start the class ______ the teacher arrives.",
+          "optEn": [
+            "therefore",
+            "but",
+            "until",
+            "or"
+          ],
+          "optHi": [
+            "therefore",
+            "but",
+            "until",
+            "or"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091626741",
+          "qEn": "The following sentences, when arranged in a logical and coherent paragraph, describe a simple process. The first and last sentences of the paragraph are fixed. Choose the option that presents the correct sequence of the middle sentences (A, B, C, D, E) to form a meaningful paragraph.\nFirst sentence: Making a perfect cup of tea is easy but precise.\n(A) Pour boiling water over the tea leaves or tea bag.\n(B) Remove the tea bag, add milk or sugar if you want, and enjoy.\n(C) First, boil fresh cold water.\n(D) While water heats, put tea in your cup or pot.\n(E) Let the tea steep for 3–5 minutes.\nLast sentence: This attention to detail makes tea comforting.",
+          "qHi": "The following sentences, when arranged in a logical and coherent paragraph, describe a simple process. The first and last sentences of the paragraph are fixed. Choose the option that presents the correct sequence of the middle sentences (A, B, C, D, E) to form a meaningful paragraph.\nFirst sentence: Making a perfect cup of tea is easy but precise.\n(A) Pour boiling water over the tea leaves or tea bag.\n(B) Remove the tea bag, add milk or sugar if you want, and enjoy.\n(C) First, boil fresh cold water.\n(D) While water heats, put tea in your cup or pot.\n(E) Let the tea steep for 3–5 minutes.\nLast sentence: This attention to detail makes tea comforting.",
+          "optEn": [
+            "DCBEA",
+            "CDAEB",
+            "BADCE",
+            "ACEDB"
+          ],
+          "optHi": [
+            "DCBEA",
+            "CDAEB",
+            "BADCE",
+            "ACEDB"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091626952",
+          "qEn": "The parts labeled (OPQRST) form a single sentence when rearranged correctly. Choose the correct sequence to make a meaningful sentence.\nO: a policy widely debated for its economic impact,\nP: the government's decision to subsidize renewable energy,\nQ: ultimately led to\nR: a significant reduction in carbon emissions\nS: despite initial skepticism from industrial sectors,\nT: within just five years.",
+          "qHi": "The parts labeled (OPQRST) form a single sentence when rearranged correctly. Choose the correct sequence to make a meaningful sentence.\nO: a policy widely debated for its economic impact,\nP: the government's decision to subsidize renewable energy,\nQ: ultimately led to\nR: a significant reduction in carbon emissions\nS: despite initial skepticism from industrial sectors,\nT: within just five years.",
+          "optEn": [
+            "OPSQRT",
+            "STQORP",
+            "POSQRT",
+            "PSOQTR"
+          ],
+          "optHi": [
+            "OPSQRT",
+            "STQORP",
+            "POSQRT",
+            "PSOQTR"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506609",
+          "qEn": "Choose the option that best replaces the underlined text. The accused was released from prison because he was formally cleared of all criminal charges.\n[Highlighted: formally cleared of all criminal charges]",
+          "qHi": "Choose the option that best replaces the underlined text. The accused was released from prison because he was formally cleared of all criminal charges.\n[Highlighted: formally cleared of all criminal charges]",
+          "optEn": [
+            "detained",
+            "convicted",
+            "acquitted",
+            "arrested"
+          ],
+          "optHi": [
+            "detained",
+            "convicted",
+            "acquitted",
+            "arrested"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091508654",
+          "qEn": "Select the most appropriate option to complete the sentence. The students waited ______ the school gate for the bus.",
+          "qHi": "Select the most appropriate option to complete the sentence. The students waited ______ the school gate for the bus.",
+          "optEn": [
+            "through",
+            "under",
+            "in",
+            "at"
+          ],
+          "optHi": [
+            "through",
+            "under",
+            "in",
+            "at"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091627077",
+          "qEn": "Select a specific word from the options below to replace the underlined group of words in the following sentence. Her habit of describing her own life and experiences in a way that is meant to make people feel sorry for her was tiresome to her friends.\n[Highlighted: meant to make people feel sorry for her]",
+          "qHi": "Select a specific word from the options below to replace the underlined group of words in the following sentence. Her habit of describing her own life and experiences in a way that is meant to make people feel sorry for her was tiresome to her friends.\n[Highlighted: meant to make people feel sorry for her]",
+          "optEn": [
+            "Victimhood",
+            "Narcissism",
+            "Melodrama",
+            "Hypochondria"
+          ],
+          "optHi": [
+            "Victimhood",
+            "Narcissism",
+            "Melodrama",
+            "Hypochondria"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091627043",
+          "qEn": "Select a specific word from the options below to replace the underlined group of words in the following sentence. After the earthquake, the city was in a state of complete disorder and confusion.\n[Highlighted: a state of complete disorder and confusion]",
+          "qHi": "Select a specific word from the options below to replace the underlined group of words in the following sentence. After the earthquake, the city was in a state of complete disorder and confusion.\n[Highlighted: a state of complete disorder and confusion]",
+          "optEn": [
+            "Pandemonium",
+            "Chaos",
+            "Havoc",
+            "Anarchy"
+          ],
+          "optHi": [
+            "Pandemonium",
+            "Chaos",
+            "Havoc",
+            "Anarchy"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091627174",
+          "qEn": "Choose the most suitable option to complete the sentence meaningfully. Every morning, my neighbor ____ his dog for a walk in the park.",
+          "qHi": "Choose the most suitable option to complete the sentence meaningfully. Every morning, my neighbor ____ his dog for a walk in the park.",
+          "optEn": [
+            "takes",
+            "take",
+            "is taking",
+            "taken"
+          ],
+          "optHi": [
+            "takes",
+            "take",
+            "is taking",
+            "taken"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091627166",
+          "qEn": "Choose the most suitable option to complete the sentence meaningfully. The presentation will start exactly ____ 3:00 PM, so please be seated by then.",
+          "qHi": "Choose the most suitable option to complete the sentence meaningfully. The presentation will start exactly ____ 3:00 PM, so please be seated by then.",
+          "optEn": [
+            "by",
+            "on",
+            "at",
+            "in"
+          ],
+          "optHi": [
+            "by",
+            "on",
+            "at",
+            "in"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506851",
+          "qEn": "Fill in the blank with the most appropriate option. The rescue team ______ through the dense forest to search for the missing hikers.",
+          "qHi": "Fill in the blank with the most appropriate option. The rescue team ______ through the dense forest to search for the missing hikers.",
+          "optEn": [
+            "commuted",
+            "sauntered",
+            "loitered",
+            "traversed"
+          ],
+          "optHi": [
+            "commuted",
+            "sauntered",
+            "loitered",
+            "traversed"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506743",
+          "qEn": "The question below consists of a set of labeled phrases. Out of the four options given, select the most logical order to form a coherent sentence.\nP: the earth and rivers vanish into caves, nature reveals\nQ: deep in the forests of Meghalaya, where clouds kiss\nR: her most secret artistry—alive, mysterious, and forever\nS: beyond the full grasp of human understanding",
+          "qHi": "The question below consists of a set of labeled phrases. Out of the four options given, select the most logical order to form a coherent sentence.\nP: the earth and rivers vanish into caves, nature reveals\nQ: deep in the forests of Meghalaya, where clouds kiss\nR: her most secret artistry—alive, mysterious, and forever\nS: beyond the full grasp of human understanding",
+          "optEn": [
+            "RPSQ",
+            "QPRS",
+            "PSQR",
+            "SQRP"
+          ],
+          "optHi": [
+            "RPSQ",
+            "QPRS",
+            "PSQR",
+            "SQRP"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091490204",
+          "qEn": "Select the most appropriate option that can substitute the underlined segment in the given sentence. He was rewarded for his honesty and truthfulness in reporting the lost wallet.\n[Highlighted: honesty and truthfulness]",
+          "qHi": "Select the most appropriate option that can substitute the underlined segment in the given sentence. He was rewarded for his honesty and truthfulness in reporting the lost wallet.\n[Highlighted: honesty and truthfulness]",
+          "optEn": [
+            "obedience",
+            "integrity",
+            "diplomacy",
+            "deceit"
+          ],
+          "optHi": [
+            "obedience",
+            "integrity",
+            "diplomacy",
+            "deceit"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506876",
+          "qEn": "Convert the following sentence from Active to Passive Voice. The volunteers cleaned the park last weekend.",
+          "qHi": "Convert the following sentence from Active to Passive Voice. The volunteers cleaned the park last weekend.",
+          "optEn": [
+            "The park will be cleaned by the volunteers last weekend.",
+            "The park has been cleaned by the volunteers last weekend.",
+            "The park is cleaned by the volunteers last weekend.",
+            "The park was cleaned by the volunteers last weekend."
+          ],
+          "optHi": [
+            "The park will be cleaned by the volunteers last weekend.",
+            "The park has been cleaned by the volunteers last weekend.",
+            "The park is cleaned by the volunteers last weekend.",
+            "The park was cleaned by the volunteers last weekend."
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091490282",
+          "qEn": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The custom of marrying within one’s own social group or caste still exists in some parts of society.\n[Highlighted: marrying within one’s own social group or caste]",
+          "qHi": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The custom of marrying within one’s own social group or caste still exists in some parts of society.\n[Highlighted: marrying within one’s own social group or caste]",
+          "optEn": [
+            "monogamy",
+            "endogamy",
+            "celibacy",
+            "polygamy"
+          ],
+          "optHi": [
+            "monogamy",
+            "endogamy",
+            "celibacy",
+            "polygamy"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506822",
+          "qEn": "Fill in the blank with the most appropriate option. The team celebrated their victory _____ they had worked hard to earn it.",
+          "qHi": "Fill in the blank with the most appropriate option. The team celebrated their victory _____ they had worked hard to earn it.",
+          "optEn": [
+            "yet",
+            "while",
+            "as",
+            "whereas"
+          ],
+          "optHi": [
+            "yet",
+            "while",
+            "as",
+            "whereas"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091490126",
+          "qEn": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The building where books are kept for reading or borrowing was renovated recently.\n[Highlighted: building where books are kept for reading or borrowing]",
+          "qHi": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The building where books are kept for reading or borrowing was renovated recently.\n[Highlighted: building where books are kept for reading or borrowing]",
+          "optEn": [
+            "museum",
+            "laboratory",
+            "library",
+            "gallery"
+          ],
+          "optHi": [
+            "museum",
+            "laboratory",
+            "library",
+            "gallery"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091490143",
+          "qEn": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Her wise and careful handling of the situation impressed everyone at the meeting.\n[Highlighted: wise and careful]",
+          "qHi": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Her wise and careful handling of the situation impressed everyone at the meeting.\n[Highlighted: wise and careful]",
+          "optEn": [
+            "equanimous",
+            "congenial",
+            "altruistic",
+            "judicious"
+          ],
+          "optHi": [
+            "equanimous",
+            "congenial",
+            "altruistic",
+            "judicious"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091500313",
+          "qEn": "In the given question, a statement divided into different segments is given. Rearrange all the segments to form a coherent statement. A new element (P) / That glowed brightly (Q) / The scientist discovered (R) / When mixed with water (S)",
+          "qHi": "In the given question, a statement divided into different segments is given. Rearrange all the segments to form a coherent statement. A new element (P) / That glowed brightly (Q) / The scientist discovered (R) / When mixed with water (S)",
+          "optEn": [
+            "RPQS",
+            "PQSR",
+            "PSRQ",
+            "RQSP"
+          ],
+          "optHi": [
+            "RPQS",
+            "PQSR",
+            "PSRQ",
+            "RQSP"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "English Language and Comprehension1",
+      "nameHi": "अंग्रेज़ी भाषा और बोधगम्यता1",
+      "questions": [
+        {
+          "qid": "441009947947",
+          "qEn": "Identify the correctly spelled word to complete the sentence. The scientist's __________ were recognized internationally.",
+          "qHi": "Identify the correctly spelled word to complete the sentence. The scientist's __________ were recognized internationally.",
+          "optEn": [
+            "acheivments",
+            "achievements",
+            "acheivements",
+            "achievments"
+          ],
+          "optHi": [
+            "acheivments",
+            "achievements",
+            "acheivements",
+            "achievments"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091631357",
+          "qEn": "Read the given sentence carefully and select the option that converts it into passive voice. I will help them solve the problem during the meeting.",
+          "qHi": "Read the given sentence carefully and select the option that converts it into passive voice. I will help them solve the problem during the meeting.",
+          "optEn": [
+            "They will helped by me to solve the problem.",
+            "They were helped by me to solve the problem.",
+            "They will be helped by me to solve the problem.",
+            "They are helped by me to solve the problem."
+          ],
+          "optHi": [
+            "They will helped by me to solve the problem.",
+            "They were helped by me to solve the problem.",
+            "They will be helped by me to solve the problem.",
+            "They are helped by me to solve the problem."
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009478669",
+          "qEn": "Select the most appropriate passive voice of the sentence given below. Savita has prepared dinner.",
+          "qHi": "Select the most appropriate passive voice of the sentence given below. Savita has prepared dinner.",
+          "optEn": [
+            "Dinner has been prepared by Savita.",
+            "Dinner is being prepared by Savita.",
+            "Dinner had been prepared by Savita.",
+            "Dinner have been prepared by Savita."
+          ],
+          "optHi": [
+            "Dinner has been prepared by Savita.",
+            "Dinner is being prepared by Savita.",
+            "Dinner had been prepared by Savita.",
+            "Dinner have been prepared by Savita."
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009481704",
+          "qEn": "Select the option that expresses the given sentence in passive voice. They are painting the house.",
+          "qHi": "Select the option that expresses the given sentence in passive voice. They are painting the house.",
+          "optEn": [
+            "The house has been painted by them.",
+            "The house is being painted by them.",
+            "The house is painted by them.",
+            "The house was being painted by them."
+          ],
+          "optHi": [
+            "The house has been painted by them.",
+            "The house is being painted by them.",
+            "The house is painted by them.",
+            "The house was being painted by them."
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506904",
+          "qEn": "Choose the option which completes the given sentence correctly in direct speech. Direct Speech: Rita said, ___________________. Indirect Speech: Rita said that she would visit her grandmother the next day.",
+          "qHi": "Choose the option which completes the given sentence correctly in direct speech. Direct Speech: Rita said, ___________________. Indirect Speech: Rita said that she would visit her grandmother the next day.",
+          "optEn": [
+            "“I am visiting my grandmother the next day.”",
+            "“I would visited my grandmother tomorrow.”",
+            "“I will visit my grandmother tomorrow.”",
+            "“I visit my grandmother tomorrow.”"
+          ],
+          "optHi": [
+            "“I am visiting my grandmother the next day.”",
+            "“I would visited my grandmother tomorrow.”",
+            "“I will visit my grandmother tomorrow.”",
+            "“I visit my grandmother tomorrow.”"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091621351",
+          "qEn": "Read the following sentence and identify the wrongly spelt word. After the heavy storm, the couragous residents started to rebuild their damaged houses with remarkable speed and great determination.",
+          "qHi": "Read the following sentence and identify the wrongly spelt word. After the heavy storm, the couragous residents started to rebuild their damaged houses with remarkable speed and great determination.",
+          "optEn": [
+            "remarkable",
+            "determination",
+            "damaged",
+            "couragous"
+          ],
+          "optHi": [
+            "remarkable",
+            "determination",
+            "damaged",
+            "couragous"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009198990",
+          "qEn": "Select the most appropriate option that rectifies the underlined incorrectly spelt word in the given sentence. His careless remarks during the meeting could jeoperdise the entire project. [Highlighted: jeoperdise]",
+          "qHi": "Select the most appropriate option that rectifies the underlined incorrectly spelt word in the given sentence. His careless remarks during the meeting could jeoperdise the entire project. [Highlighted: jeoperdise]",
+          "optEn": [
+            "jeopardise",
+            "jeopardizee",
+            "jieopardize",
+            "geoperdize"
+          ],
+          "optHi": [
+            "jeopardise",
+            "jeopardizee",
+            "jieopardize",
+            "geoperdize"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091038828",
+          "qEn": "Choose the correct spelling of the highlighted word from the options provided. The lieutanant gave a peculiar order to the battalion. [Highlighted: lieutanant]",
+          "qHi": "Choose the correct spelling of the highlighted word from the options provided. The lieutanant gave a peculiar order to the battalion. [Highlighted: lieutanant]",
+          "optEn": [
+            "lieutenent",
+            "lieutenant",
+            "lieuttenant",
+            "lieuttenent"
+          ],
+          "optHi": [
+            "lieutenent",
+            "lieutenant",
+            "lieuttenant",
+            "lieuttenent"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009478677",
+          "qEn": "Choose the correct active voice form of the given sentence. The novel was being discussed by the literature circle when the guest speaker arrived.",
+          "qHi": "Choose the correct active voice form of the given sentence. The novel was being discussed by the literature circle when the guest speaker arrived.",
+          "optEn": [
+            "The literature circle were discussing the novel when the guest speaker arrived.",
+            "The literature circle was discussing the novel when the guest speaker arrived.",
+            "The literature circle had discussed the novel when the guest speaker arrived.",
+            "The literature circle discussed the novel when the guest speaker arrived."
+          ],
+          "optHi": [
+            "The literature circle were discussing the novel when the guest speaker arrived.",
+            "The literature circle was discussing the novel when the guest speaker arrived.",
+            "The literature circle had discussed the novel when the guest speaker arrived.",
+            "The literature circle discussed the novel when the guest speaker arrived."
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009199015",
+          "qEn": "Select the most appropriate option that rectifies the underlined incorrectly spelt word in the given sentence. His actions were slow and diliberate, showing he had carefully thought through every step. [Highlighted: diliberate]",
+          "qHi": "Select the most appropriate option that rectifies the underlined incorrectly spelt word in the given sentence. His actions were slow and diliberate, showing he had carefully thought through every step. [Highlighted: diliberate]",
+          "optEn": [
+            "dileberate",
+            "deleberate",
+            "dilibirate",
+            "deliberate"
+          ],
+          "optHi": [
+            "dileberate",
+            "deleberate",
+            "dilibirate",
+            "deliberate"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506963",
+          "qEn": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhat best describes the theme of the passage?",
+          "qHi": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhat best describes the theme of the passage?",
+          "optEn": [
+            "The importance of family traditions",
+            "The struggle between humans and the sea",
+            "The strength of education and perseverance",
+            "The power of nature’s unpredictability"
+          ],
+          "optHi": [
+            "The importance of family traditions",
+            "The struggle between humans and the sea",
+            "The strength of education and perseverance",
+            "The power of nature’s unpredictability"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506960",
+          "qEn": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nHow does this story connect to the real world?",
+          "qHi": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nHow does this story connect to the real world?",
+          "optEn": [
+            "It warns against modern technology.",
+            "It highlights the need for global cooperation.",
+            "It reflects real struggles of coastal communities.",
+            "It discusses tourism and economic growth."
+          ],
+          "optHi": [
+            "It warns against modern technology.",
+            "It highlights the need for global cooperation.",
+            "It reflects real struggles of coastal communities.",
+            "It discusses tourism and economic growth."
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506961",
+          "qEn": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhat can be inferred about Meera’s character?",
+          "qHi": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhat can be inferred about Meera’s character?",
+          "optEn": [
+            "She relied on others for success.",
+            "She was ambitious and resilient.",
+            "She was fearful but obedient.",
+            "She disliked her hometown."
+          ],
+          "optHi": [
+            "She relied on others for success.",
+            "She was ambitious and resilient.",
+            "She was fearful but obedient.",
+            "She disliked her hometown."
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506962",
+          "qEn": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhich title suits the passage best?",
+          "qHi": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhich title suits the passage best?",
+          "optEn": [
+            "Rising with the Waves",
+            "The Storm that Broke Dreams",
+            "Lessons from the Coastline",
+            "Between Nets and Knowledge"
+          ],
+          "optHi": [
+            "Rising with the Waves",
+            "The Storm that Broke Dreams",
+            "Lessons from the Coastline",
+            "Between Nets and Knowledge"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091506959",
+          "qEn": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhich structural feature stands out in the passage?",
+          "qHi": "Comprehension:\nRead the following passage and answer the questions given below.\nBorn in a small coastal town, Meera had always been fascinated by the sea. Her father, a fisherman, often warned her of its unpredictable moods, but she saw only its endless beauty and mystery. When a severe storm destroyed most of the village boats, many families lost their livelihood. Instead of despairing, Meera decided to learn marine engineering to help rebuild stronger, safer vessels. With the help of scholarships and long nights of study, she graduated from a top institute and returned home to design storm-resistant boats. Her innovation not only revived her village’s fishing industry but also drew the attention of coastal communities across the country. Through seminars and training programs, she shared her designs widely, promoting eco-friendly methods and sustainable technologies. Meera’s journey from a fisherman's daughter to a pioneer in sustainable marine technology inspired many young girls to believe that determination, education, and compassion could turn even the fiercest tides in one’s favor.\nWhich structural feature stands out in the passage?",
+          "optEn": [
+            "Description of multiple locations",
+            "Use of dialogue between characters",
+            "Comparison between two professions",
+            "Chronological narration of life events"
+          ],
+          "optHi": [
+            "Description of multiple locations",
+            "Use of dialogue between characters",
+            "Comparison between two professions",
+            "Chronological narration of life events"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091489463",
+          "qEn": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhich title best reflects the message of the passage?",
+          "qHi": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhich title best reflects the message of the passage?",
+          "optEn": [
+            "The Strength of the Pack",
+            "The Fire of Humanity",
+            "Lessons from the Wild",
+            "The Shadow Panther"
+          ],
+          "optHi": [
+            "The Strength of the Pack",
+            "The Fire of Humanity",
+            "Lessons from the Wild",
+            "The Shadow Panther"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091489465",
+          "qEn": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhat does the description of animals suggest about Mowgli’s understanding of the jungle?",
+          "qHi": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhat does the description of animals suggest about Mowgli’s understanding of the jungle?",
+          "optEn": [
+            "He thought animals were foolish.",
+            "He saw each creature as a teacher with its own wisdom.",
+            "He wanted to rule over the animals.",
+            "He feared the animals deeply."
+          ],
+          "optHi": [
+            "He thought animals were foolish.",
+            "He saw each creature as a teacher with its own wisdom.",
+            "He wanted to rule over the animals.",
+            "He feared the animals deeply."
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091489464",
+          "qEn": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhat can we infer about Mowgli’s feelings toward humans?",
+          "qHi": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhat can we infer about Mowgli’s feelings toward humans?",
+          "optEn": [
+            "He disliked them entirely.",
+            "He wanted to become fully human.",
+            "He was curious but uncertain about them.",
+            "He believed they were superior."
+          ],
+          "optHi": [
+            "He disliked them entirely.",
+            "He wanted to become fully human.",
+            "He was curious but uncertain about them.",
+            "He believed they were superior."
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091489462",
+          "qEn": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nChoose the word closest in meaning to \"untrustworthy\" as used in the passage.",
+          "qHi": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nChoose the word closest in meaning to \"untrustworthy\" as used in the passage.",
+          "optEn": [
+            "Loyal",
+            "Rude",
+            "Unreliable",
+            "Clever"
+          ],
+          "optHi": [
+            "Loyal",
+            "Rude",
+            "Unreliable",
+            "Clever"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091489466",
+          "qEn": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhich statement best summarizes the passage?",
+          "qHi": "Comprehension:\nRead the given passage and answer the questions that follow.\nIn the deep jungle, Mowgli grew up among the animals and learned their ways. He listened to the river as if it spoke, and understood the silence of the stones. The wolves taught him how to live and hunt together as a pack, to read the wind for danger, and to follow the laws that kept the jungle in balance. Each creature had its own nature — the panther moved quietly like a shadow, the bear was slow and strong, and the jackal was clever but untrustworthy. Living between the human and animal worlds, Mowgli learned many lessons. He realized that courage without wisdom could be dangerous, and that cleverness without friendship was lonely. Sometimes, as he sat by the fire left by humans, he wondered if people were as wise as the animals. In the jungle, he learned that true knowledge comes slowly, through patience and careful listening.\nWhich statement best summarizes the passage?",
+          "optEn": [
+            "Mowgli misses human society and wishes to return to it.",
+            "The jungle teaches Mowgli wisdom and patience through observation.",
+            "Mowgli learns to survive by defeating dangerous animals.",
+            "The animals refuse to accept Mowgli as one of their own."
+          ],
+          "optHi": [
+            "Mowgli misses human society and wishes to return to it.",
+            "The jungle teaches Mowgli wisdom and patience through observation.",
+            "Mowgli learns to survive by defeating dangerous animals.",
+            "The animals refuse to accept Mowgli as one of their own."
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "Hindi Language and Comprehension",
+      "nameHi": "हिंदी भाषा और बोधगम्यता",
+      "questions": [
+        {
+          "qid": "4410091373801",
+          "qEn": "सर्वोचित क्रिया शब्द से दिए गये वाक्य का रिक्त स्थान पूर्ण करें— वह तेज़ हवा में पतंग ______ के लिए छत पर गया था।",
+          "qHi": "सर्वोचित क्रिया शब्द से दिए गये वाक्य का रिक्त स्थान पूर्ण करें— वह तेज़ हवा में पतंग ______ के लिए छत पर गया था।",
+          "optEn": [
+            "लहराने",
+            "फहराने",
+            "उड़ाने",
+            "लड़ाने"
+          ],
+          "optHi": [
+            "लहराने",
+            "फहराने",
+            "उड़ाने",
+            "लड़ाने"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009236847",
+          "qEn": "निम्नलिखित में से एक लोकोक्ति-युग्म सुमेलित नहीं है-",
+          "qHi": "निम्नलिखित में से एक लोकोक्ति-युग्म सुमेलित नहीं है-",
+          "optEn": [
+            "अभी दिल्ली दूर है-अभी तो बहुत प्रयास करना है।",
+            "आधा तीतर, आधा बटेर-बेजोड़ चीज; बेतुकी बात।",
+            "आप भला तो जग भला –अत्यधिक खुश होना।",
+            "अरहर की टट्टी, गुजराती ताला-एक बेमेल काम।"
+          ],
+          "optHi": [
+            "अभी दिल्ली दूर है-अभी तो बहुत प्रयास करना है।",
+            "आधा तीतर, आधा बटेर-बेजोड़ चीज; बेतुकी बात।",
+            "आप भला तो जग भला –अत्यधिक खुश होना।",
+            "अरहर की टट्टी, गुजराती ताला-एक बेमेल काम।"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009368585",
+          "qEn": "निम्नलिखित वाक्य के रिक्त स्थान में उचित क्रिया की पूर्ति कीजिए - ‘ आशीष ___________रहा है।’",
+          "qHi": "निम्नलिखित वाक्य के रिक्त स्थान में उचित क्रिया की पूर्ति कीजिए - ‘ आशीष ___________रहा है।’",
+          "optEn": [
+            "जाते",
+            "पढ़ी",
+            "लिख",
+            "आते"
+          ],
+          "optHi": [
+            "जाते",
+            "पढ़ी",
+            "लिख",
+            "आते"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091373797",
+          "qEn": "सर्वोचित क्रिया शब्द से दिए गये वाक्य का रिक्त स्थान पूर्ण करें— बच्चे खुशी से मैदान में गेंद के साथ ______।",
+          "qHi": "सर्वोचित क्रिया शब्द से दिए गये वाक्य का रिक्त स्थान पूर्ण करें— बच्चे खुशी से मैदान में गेंद के साथ ______।",
+          "optEn": [
+            "बतिया रहे थे",
+            "दौड़ लगा रहे थे",
+            "खेल रहे थे",
+            "पढ़ रहे थे"
+          ],
+          "optHi": [
+            "बतिया रहे थे",
+            "दौड़ लगा रहे थे",
+            "खेल रहे थे",
+            "पढ़ रहे थे"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091509295",
+          "qEn": "निम्नलिखित वाक्यांश एक वाक्य का अभिन्न अंग हैं, जो यहाँ क्रम में नहीं दिए गए हैं। इनको क्रम में लगाइए\n1. इस संकट से बचने का सबसे अच्छा उपाय है\n2. पास के दूसरे सरोवर में चले जाएँ\n3. कि सवेरा होने से पहले हम सब यह सरोवर छोड़कर\n4. अनागतविधाता ने कहा कि",
+          "qHi": "निम्नलिखित वाक्यांश एक वाक्य का अभिन्न अंग हैं, जो यहाँ क्रम में नहीं दिए गए हैं। इनको क्रम में लगाइए\n1. इस संकट से बचने का सबसे अच्छा उपाय है\n2. पास के दूसरे सरोवर में चले जाएँ\n3. कि सवेरा होने से पहले हम सब यह सरोवर छोड़कर\n4. अनागतविधाता ने कहा कि",
+          "optEn": [
+            "4,3,2,1",
+            "1,2,3,4",
+            "1,3,4,2",
+            "4,1,3,2"
+          ],
+          "optHi": [
+            "4,3,2,1",
+            "1,2,3,4",
+            "1,3,4,2",
+            "4,1,3,2"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091594088",
+          "qEn": "'पैर से लेकर सिर तक' वाक्यांश के लिए उचित शब्द क्या होगा?",
+          "qHi": "'पैर से लेकर सिर तक' वाक्यांश के लिए उचित शब्द क्या होगा?",
+          "optEn": [
+            "आमाशय",
+            "आश्वस्त",
+            "उत्क्षिप्त",
+            "आपादमस्तक"
+          ],
+          "optHi": [
+            "आमाशय",
+            "आश्वस्त",
+            "उत्क्षिप्त",
+            "आपादमस्तक"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091267473",
+          "qEn": "निम्नलिखित में से कौन सी एक लोकोक्ति और उसका अर्थ युग्म अशुद्ध है?",
+          "qHi": "निम्नलिखित में से कौन सी एक लोकोक्ति और उसका अर्थ युग्म अशुद्ध है?",
+          "optEn": [
+            "भागे भूत की लँगोटी ही सही- कुछ ना पाने से निराश को कुछ ही मिल जाना",
+            "अंत भला तो सब भला-कर्म का फल अच्छा हो तो सब ठीक है",
+            "थोथा चना बाजे घना- कम गुण वाले अधिक बढ़-चढ़कर बोलते हैं",
+            "बिल्ली के भागों छीका टूटा- सबका मनमाने ढंग से चलना"
+          ],
+          "optHi": [
+            "भागे भूत की लँगोटी ही सही- कुछ ना पाने से निराश को कुछ ही मिल जाना",
+            "अंत भला तो सब भला-कर्म का फल अच्छा हो तो सब ठीक है",
+            "थोथा चना बाजे घना- कम गुण वाले अधिक बढ़-चढ़कर बोलते हैं",
+            "बिल्ली के भागों छीका टूटा- सबका मनमाने ढंग से चलना"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009397616",
+          "qEn": "'उत्तम मध्यम कहना' मुहावरे का सही अर्थ होगा -",
+          "qHi": "'उत्तम मध्यम कहना' मुहावरे का सही अर्थ होगा -",
+          "optEn": [
+            "भला बुरा कहना",
+            "गूढ़ रहस्य जान जाना",
+            "पेट पालना",
+            "उलट-पुलट देना"
+          ],
+          "optHi": [
+            "भला बुरा कहना",
+            "गूढ़ रहस्य जान जाना",
+            "पेट पालना",
+            "उलट-पुलट देना"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009476946",
+          "qEn": "‘अग्नि से संबंधित’ वाक्यांश के लिए एक सार्थक शब्द क्या होगा?",
+          "qHi": "‘अग्नि से संबंधित’ वाक्यांश के लिए एक सार्थक शब्द क्या होगा?",
+          "optEn": [
+            "आग्रहायण",
+            "आगार",
+            "आग्नेय",
+            "आगमिक"
+          ],
+          "optHi": [
+            "आग्रहायण",
+            "आगार",
+            "आग्नेय",
+            "आगमिक"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009476994",
+          "qEn": "निम्नलिखित वाक्यांश के लिए सार्थक शब्द लिखें। जिसका आदर न किया गया हो___",
+          "qHi": "निम्नलिखित वाक्यांश के लिए सार्थक शब्द लिखें। जिसका आदर न किया गया हो___",
+          "optEn": [
+            "अवज्ञा",
+            "पूज्य",
+            "अनादृत",
+            "आदरणीय"
+          ],
+          "optHi": [
+            "अवज्ञा",
+            "पूज्य",
+            "अनादृत",
+            "आदरणीय"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009681290",
+          "qEn": "‘जो दिखाई न देता हो’ वाक्यांश के लिए सार्थक शब्द का विकल्पों में से चयन कीजिए।",
+          "qHi": "‘जो दिखाई न देता हो’ वाक्यांश के लिए सार्थक शब्द का विकल्पों में से चयन कीजिए।",
+          "optEn": [
+            "अनंत",
+            "दूरदर्शी",
+            "अदृश्य",
+            "अनुपम"
+          ],
+          "optHi": [
+            "अनंत",
+            "दूरदर्शी",
+            "अदृश्य",
+            "अनुपम"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009653686",
+          "qEn": "जब मैं पुस्तकालय पहुँचा, तब छात्र वहाँ ___ थे। रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
+          "qHi": "जब मैं पुस्तकालय पहुँचा, तब छात्र वहाँ ___ थे। रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
+          "optEn": [
+            "पढ़े",
+            "पढ़ रहे",
+            "पढ़ते होंगे",
+            "पढ़"
+          ],
+          "optHi": [
+            "पढ़े",
+            "पढ़ रहे",
+            "पढ़ते होंगे",
+            "पढ़"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009397767",
+          "qEn": "'आटे के साथ घुन भी पिसता है' लोकोक्ति का सही अर्थ होगा -",
+          "qHi": "'आटे के साथ घुन भी पिसता है' लोकोक्ति का सही अर्थ होगा -",
+          "optEn": [
+            "रूठने से अपना ही नुक्सान होता है",
+            "दोषी व्यक्ति के साथ निर्दोष भी मारा जाता है",
+            "छोटा बड़े को उपदेश देता है",
+            "दोहरा लाभ"
+          ],
+          "optHi": [
+            "रूठने से अपना ही नुक्सान होता है",
+            "दोषी व्यक्ति के साथ निर्दोष भी मारा जाता है",
+            "छोटा बड़े को उपदेश देता है",
+            "दोहरा लाभ"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091488907",
+          "qEn": "निम्नलिखित मुहावरे का सही अर्थ चुनिए— ‘खून पानी हो जाना’",
+          "qHi": "निम्नलिखित मुहावरे का सही अर्थ चुनिए— ‘खून पानी हो जाना’",
+          "optEn": [
+            "बहुत अधिक कष्ट होना",
+            "मेहनत का फल मिलना",
+            "किसी से ईर्ष्या करना",
+            "बहुत अधिक प्रसन्न होना"
+          ],
+          "optHi": [
+            "बहुत अधिक कष्ट होना",
+            "मेहनत का फल मिलना",
+            "किसी से ईर्ष्या करना",
+            "बहुत अधिक प्रसन्न होना"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009401747",
+          "qEn": "निम्न में से कौन-सी लोकोक्ति अपने अर्थ से सुमेलित है?",
+          "qHi": "निम्न में से कौन-सी लोकोक्ति अपने अर्थ से सुमेलित है?",
+          "optEn": [
+            "जिसकी लाठी उसकी भैंस -- भैंस लाठी से मानती है",
+            "जिस पत्तल में खाना उसी में छेद करना -- कृतघ्न होना",
+            "छठी का दूध याद करना -- बुरा हाल होना",
+            "जान है तो जहान है -- ज़िंदा रहने पर सबकुछ अच्छा लगता है"
+          ],
+          "optHi": [
+            "जिसकी लाठी उसकी भैंस -- भैंस लाठी से मानती है",
+            "जिस पत्तल में खाना उसी में छेद करना -- कृतघ्न होना",
+            "छठी का दूध याद करना -- बुरा हाल होना",
+            "जान है तो जहान है -- ज़िंदा रहने पर सबकुछ अच्छा लगता है"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009402001",
+          "qEn": "नीचे दिए वाक्य में रिक्त-स्थान की पूर्ति के लिए दिए गए विकल्पों में से सार्वनामिक विशेषण चुनें- मैंने ______लड़कों से पूछा।",
+          "qHi": "नीचे दिए वाक्य में रिक्त-स्थान की पूर्ति के लिए दिए गए विकल्पों में से सार्वनामिक विशेषण चुनें- मैंने ______लड़कों से पूछा।",
+          "optEn": [
+            "बड़े",
+            "तीन",
+            "उन",
+            "कुछ"
+          ],
+          "optHi": [
+            "बड़े",
+            "तीन",
+            "उन",
+            "कुछ"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009653420",
+          "qEn": "भारतीय स्वतंत्रता संग्राम ___ कई महापुरुषों ने अपने प्राणों की आहुति दी। रिक्त स्थान की पूर्ति उचित कारक से करें।",
+          "qHi": "भारतीय स्वतंत्रता संग्राम ___ कई महापुरुषों ने अपने प्राणों की आहुति दी। रिक्त स्थान की पूर्ति उचित कारक से करें।",
+          "optEn": [
+            "से",
+            "द्वारा",
+            "को",
+            "में"
+          ],
+          "optHi": [
+            "से",
+            "द्वारा",
+            "को",
+            "में"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091512514",
+          "qEn": "निम्नलिखित शब्दों को सही क्रम में लगाकर वाक्य बनाइये\nकर्तव्य / समाज / का / पालन / मूल / आधार / है",
+          "qHi": "निम्नलिखित शब्दों को सही क्रम में लगाकर वाक्य बनाइये\nकर्तव्य / समाज / का / पालन / मूल / आधार / है",
+          "optEn": [
+            "समाज का मूल आधार कर्तव्य पालन है।",
+            "समाज मूल आधार कर्तव्य का पालन है।",
+            "मूल आधार कर्तव्य समाज का पालन है।",
+            "समाज का आधार मूल कर्तव्य पालन है।"
+          ],
+          "optHi": [
+            "समाज का मूल आधार कर्तव्य पालन है।",
+            "समाज मूल आधार कर्तव्य का पालन है।",
+            "मूल आधार कर्तव्य समाज का पालन है।",
+            "समाज का आधार मूल कर्तव्य पालन है।"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009400986",
+          "qEn": "दिए गए वाक्य में उचित परिमाणवाचक विशेषण का चयन करके रिक्त स्थान की पूर्ति करें- परीक्षा के लिए --------तैयारी आवश्यक है।",
+          "qHi": "दिए गए वाक्य में उचित परिमाणवाचक विशेषण का चयन करके रिक्त स्थान की पूर्ति करें- परीक्षा के लिए --------तैयारी आवश्यक है।",
+          "optEn": [
+            "पर्याप्त",
+            "कौन-सी",
+            "यह",
+            "अच्छी"
+          ],
+          "optHi": [
+            "पर्याप्त",
+            "कौन-सी",
+            "यह",
+            "अच्छी"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009401959",
+          "qEn": "नीचे दिए वाक्यांश के लिए एक सार्थक शब्द दिए गए विकल्पों में से चुनिए- किसी काम में दूसरे से आगे बढ़ जाने की इच्छा",
+          "qHi": "नीचे दिए वाक्यांश के लिए एक सार्थक शब्द दिए गए विकल्पों में से चुनिए- किसी काम में दूसरे से आगे बढ़ जाने की इच्छा",
+          "optEn": [
+            "स्पर्द्धा",
+            "महदेच्छा",
+            "आकांक्षा",
+            "महत्वाकांक्षा"
+          ],
+          "optHi": [
+            "स्पर्द्धा",
+            "महदेच्छा",
+            "आकांक्षा",
+            "महत्वाकांक्षा"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    },
+    {
+      "name": "Hindi Language and Comprehension1",
+      "nameHi": "हिंदी भाषा और समझ1",
+      "questions": [
+        {
+          "qid": "4410091515565",
+          "qEn": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nपेड़ पर कई सूखी पत्तियाँ लटक रही थीं। [रेखांकित: सूखी]",
+          "qHi": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nपेड़ पर कई सूखी पत्तियाँ लटक रही थीं। [रेखांकित: सूखी]",
+          "optEn": [
+            "हरी",
+            "लंबी",
+            "सफेद",
+            "मोटी"
+          ],
+          "optHi": [
+            "हरी",
+            "लंबी",
+            "सफेद",
+            "मोटी"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515593",
+          "qEn": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nसुबह का शांत वातावरण मन को सुकून देता है। [रेखांकित: शांत]",
+          "qHi": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nसुबह का शांत वातावरण मन को सुकून देता है। [रेखांकित: शांत]",
+          "optEn": [
+            "हल्का",
+            "कोलाहलपूर्ण",
+            "नीला",
+            "मुलायम"
+          ],
+          "optHi": [
+            "हल्का",
+            "कोलाहलपूर्ण",
+            "नीला",
+            "मुलायम"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009283761",
+          "qEn": "वाक्य में त्रुटि की पहचान करें।\nश्याम गनित में हमेशा अच्छे अंक प्राप्त करता है।",
+          "qHi": "वाक्य में त्रुटि की पहचान करें।\nश्याम गनित में हमेशा अच्छे अंक प्राप्त करता है।",
+          "optEn": [
+            "अंक",
+            "हमेशा",
+            "गनित",
+            "प्राप्त"
+          ],
+          "optHi": [
+            "अंक",
+            "हमेशा",
+            "गनित",
+            "प्राप्त"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515523",
+          "qEn": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nघर को भीतर से हमेशा साफ रखना चाहिए। [रेखांकित: भीतर]",
+          "qHi": "दिए गए वाक्य के रेखांकित शब्द का विलोम पहचानें-\nघर को भीतर से हमेशा साफ रखना चाहिए। [रेखांकित: भीतर]",
+          "optEn": [
+            "चौकोर",
+            "मीठा",
+            "ऊँचा",
+            "बाहर"
+          ],
+          "optHi": [
+            "चौकोर",
+            "मीठा",
+            "ऊँचा",
+            "बाहर"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515487",
+          "qEn": "दिए गए वाक्य के रेखांकित शब्द का पर्यायवाची पहचानें-\nसही मार्ग चुनने से जीवन में सफलता के अवसर बढ़ते हैं। [रेखांकित: मार्ग]",
+          "qHi": "दिए गए वाक्य के रेखांकित शब्द का पर्यायवाची पहचानें-\nसही मार्ग चुनने से जीवन में सफलता के अवसर बढ़ते हैं। [रेखांकित: मार्ग]",
+          "optEn": [
+            "बाज़ार",
+            "गुलाब",
+            "दीवार",
+            "रास्ता"
+          ],
+          "optHi": [
+            "बाज़ार",
+            "गुलाब",
+            "दीवार",
+            "रास्ता"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009267069",
+          "qEn": "निम्नलिखित विकल्पों में से शुद्ध वाक्य का विकल्प चुनें -",
+          "qHi": "निम्नलिखित विकल्पों में से शुद्ध वाक्य का विकल्प चुनें -",
+          "optEn": [
+            "मैं आपके दर्शन करने आया हूँ।",
+            "मैं आपपर भक्ती रखता हूँ।",
+            "उसने माता के लिए कवीता लिखी थी।",
+            "वकीलों ने कागजों की जांच किया था।"
+          ],
+          "optHi": [
+            "मैं आपके दर्शन करने आया हूँ।",
+            "मैं आपपर भक्ती रखता हूँ।",
+            "उसने माता के लिए कवीता लिखी थी।",
+            "वकीलों ने कागजों की जांच किया था।"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "441009298060",
+          "qEn": "दिए गए वाक्य के किस भाग में त्रुटि है?\nसूर्य के तीन परियाय लिखो।",
+          "qHi": "दिए गए वाक्य के किस भाग में त्रुटि है?\nसूर्य के तीन परियाय लिखो।",
+          "optEn": [
+            "सूर्य",
+            "परियाय",
+            "लिखो।",
+            "के तीन"
+          ],
+          "optHi": [
+            "सूर्य",
+            "परियाय",
+            "लिखो।",
+            "के तीन"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091649061",
+          "qEn": "दिए गए वाक्य के किस भाग में त्रुटि है?\nवहां की जलवायु मेरे अनुकुल नहीं है।",
+          "qHi": "दिए गए वाक्य के किस भाग में त्रुटि है?\nवहां की जलवायु मेरे अनुकुल नहीं है।",
+          "optEn": [
+            "वहां की",
+            "अनुकुल",
+            "नहीं है।",
+            "जलवायु मेरे"
+          ],
+          "optHi": [
+            "वहां की",
+            "अनुकुल",
+            "नहीं है।",
+            "जलवायु मेरे"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091648841",
+          "qEn": "निम्नलिखित वाक्य में रेखांकित शब्द का विलोम क्या होगा?\nप्रदेश के मुख्यमंत्री सदाचारी हैं। [रेखांकित: सदाचारी]",
+          "qHi": "निम्नलिखित वाक्य में रेखांकित शब्द का विलोम क्या होगा?\nप्रदेश के मुख्यमंत्री सदाचारी हैं। [रेखांकित: सदाचारी]",
+          "optEn": [
+            "विनीत",
+            "विश्वासी",
+            "विहित",
+            "व्यभिचारी"
+          ],
+          "optHi": [
+            "विनीत",
+            "विश्वासी",
+            "विहित",
+            "व्यभिचारी"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091576422",
+          "qEn": "निम्नलिखित वाक्य में रेखांकित शब्द का पर्यायवाची क्या होगा?\nशंकराचार्य भारतीय मेधा का सर्वोत्तम उदाहरण हैं। [रेखांकित: मेधा]",
+          "qHi": "निम्नलिखित वाक्य में रेखांकित शब्द का पर्यायवाची क्या होगा?\nशंकराचार्य भारतीय मेधा का सर्वोत्तम उदाहरण हैं। [रेखांकित: मेधा]",
+          "optEn": [
+            "प्रज्ञा",
+            "शील",
+            "स्फूर्ति",
+            "रियाया"
+          ],
+          "optHi": [
+            "प्रज्ञा",
+            "शील",
+            "स्फूर्ति",
+            "रियाया"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091653365",
+          "qEn": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\n2025 तक कितने गाँवों को हाईस्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का लक्ष्य है?",
+          "qHi": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\n2025 तक कितने गाँवों को हाईस्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का लक्ष्य है?",
+          "optEn": [
+            "6.4 लाख",
+            "6.64 लाख",
+            "2.64 लाख",
+            "2.06 लाख"
+          ],
+          "optHi": [
+            "6.4 लाख",
+            "6.64 लाख",
+            "2.64 लाख",
+            "2.06 लाख"
+          ],
+          "ans": 0,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091653366",
+          "qEn": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारत की पहली ऑप्टिकल फाइबर परियोजना 2018 में किसको आपस में जोड़ती है?",
+          "qHi": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारत की पहली ऑप्टिकल फाइबर परियोजना 2018 में किसको आपस में जोड़ती है?",
+          "optEn": [
+            "दिल्ली और लक्ष्यद्वीप",
+            "कश्मीर से कन्याकुमारी",
+            "दादर नगर से मुंबई",
+            "चेन्नई-अंडमान"
+          ],
+          "optHi": [
+            "दिल्ली और लक्ष्यद्वीप",
+            "कश्मीर से कन्याकुमारी",
+            "दादर नगर से मुंबई",
+            "चेन्नई-अंडमान"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091653367",
+          "qEn": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारतनेट ने दिसंबर 2023 तक कितनी नौकरियों का सृजन कर लिया है?",
+          "qHi": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारतनेट ने दिसंबर 2023 तक कितनी नौकरियों का सृजन कर लिया है?",
+          "optEn": [
+            "27 लाख",
+            "12 लाख",
+            "15 लाख",
+            "20 लाख"
+          ],
+          "optHi": [
+            "27 लाख",
+            "12 लाख",
+            "15 लाख",
+            "20 लाख"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091653363",
+          "qEn": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nउपर्युक्त गद्यांश के आधार पर शीर्षक बताएं-",
+          "qHi": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nउपर्युक्त गद्यांश के आधार पर शीर्षक बताएं-",
+          "optEn": [
+            "भारत में नया संजाल",
+            "भारत की योजना",
+            "भारत नेट का विस्तृत संसार",
+            "भारत की अर्थव्यवस्था"
+          ],
+          "optHi": [
+            "भारत में नया संजाल",
+            "भारत की योजना",
+            "भारत नेट का विस्तृत संसार",
+            "भारत की अर्थव्यवस्था"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091653364",
+          "qEn": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारत नेट क्या है?",
+          "qHi": "निम्नलिखित गद्यांश के आधार पर प्रश्नों के उत्तर दीजिए।\nभारत नेट भारत का विस्तृत ऑप्टिक फाइबर हाईवे है, जो डिजिटल दूरी को कम करके कनेक्टिविटी की चुनौतियों को पार करता है। यह 1.39 लाख करोड़ रुपए के बजट के साथ दुनिया की सबसे बड़ी ग्रामीण ब्रॉडबैंड पहल की स्थापना करता है। 2025 तक 6.4 लाख गाँवों को हाई स्पीड ब्रॉडबैंड नेटवर्क से जोड़ने का महत्त्वाकांक्षी लक्ष्य है। 2018 से, दिसंबर 2023 तक देश में 6.64 लाख किलोमीटर ऑप्टिकल फाइबर बिछाया गया है। दिसंबर 2023 तक कुल 2.64 लाख नियोजित सेवाओं में से 2.08 लाख ग्राम पंचायतें पहले से ही सेवाओं के साथ सशक्त है। भारतनेट ने दिसंबर 2023 तक पहले ही 12 लाख नौकरियों का सृजन कर लिया है और इसके आर्थिक प्रभाव को दर्शाते हुए 2025 तक 1 लाख करोड़ रुपए का सृजन करने का अनुमान है। भारत की पहली 2,312 किलोमीटर लंबी ऑप्टिकल फाइबर परियोजना 2018 में चेन्नई-अंडमान और निकोबार द्वीप समूह को जोड़ने के लिए पूरी की गई थी।\n\nभारत नेट क्या है?",
+          "optEn": [
+            "इंफ्रास्ट्रक्चर एवं हाइवे",
+            "कनेक्टिविटी एवं हाइवे",
+            "ऑप्टिक फाइबर हाईवे",
+            "रोपवे एवं हाइवे"
+          ],
+          "optHi": [
+            "इंफ्रास्ट्रक्चर एवं हाइवे",
+            "कनेक्टिविटी एवं हाइवे",
+            "ऑप्टिक फाइबर हाईवे",
+            "रोपवे एवं हाइवे"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515791",
+          "qEn": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\n“निराकरण” शब्द का अर्थ है—",
+          "qHi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\n“निराकरण” शब्द का अर्थ है—",
+          "optEn": [
+            "शुरुआत करना",
+            "समाधान करना",
+            "आलोचना करना",
+            "रोकना"
+          ],
+          "optHi": [
+            "शुरुआत करना",
+            "समाधान करना",
+            "आलोचना करना",
+            "रोकना"
+          ],
+          "ans": 1,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515790",
+          "qEn": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nगद्यांश के अनुसार निम्न में से कौन सा कथन सही है?",
+          "qHi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nगद्यांश के अनुसार निम्न में से कौन सा कथन सही है?",
+          "optEn": [
+            "शशिभूषण केवल पाठ्य-पुस्तकें पढ़ता है।",
+            "वह विद्यालय की गतिविधियों में भाग नहीं लेता।",
+            "शशिभूषण को प्रश्न पूछने में संकोच होता है।",
+            "शशिभूषण ज्ञान प्राप्ति के लिए सदैव तत्पर रहता है।"
+          ],
+          "optHi": [
+            "शशिभूषण केवल पाठ्य-पुस्तकें पढ़ता है।",
+            "वह विद्यालय की गतिविधियों में भाग नहीं लेता।",
+            "शशिभूषण को प्रश्न पूछने में संकोच होता है।",
+            "शशिभूषण ज्ञान प्राप्ति के लिए सदैव तत्पर रहता है।"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515789",
+          "qEn": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nगद्यांश का मुख्य विषय क्या है?",
+          "qHi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nगद्यांश का मुख्य विषय क्या है?",
+          "optEn": [
+            "विद्यार्थियों का सामाजिक जीवन",
+            "विद्यालय की दिनचर्या",
+            "राष्ट्र में तकनीकी प्रगति",
+            "शशिभूषण के गुण और अध्ययनशीलता"
+          ],
+          "optHi": [
+            "विद्यार्थियों का सामाजिक जीवन",
+            "विद्यालय की दिनचर्या",
+            "राष्ट्र में तकनीकी प्रगति",
+            "शशिभूषण के गुण और अध्ययनशीलता"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515792",
+          "qEn": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nइस गद्यांश का उपयुक्त शीर्षक क्या होगा?",
+          "qHi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nइस गद्यांश का उपयुक्त शीर्षक क्या होगा?",
+          "optEn": [
+            "विद्यार्थी और विद्यालय",
+            "भविष्य की समस्याएँ",
+            "राष्ट्र की उन्नति के मार्ग",
+            "आदर्श छात्र शशिभूषण"
+          ],
+          "optHi": [
+            "विद्यार्थी और विद्यालय",
+            "भविष्य की समस्याएँ",
+            "राष्ट्र की उन्नति के मार्ग",
+            "आदर्श छात्र शशिभूषण"
+          ],
+          "ans": 3,
+          "solEn": "",
+          "solHi": ""
+        },
+        {
+          "qid": "4410091515788",
+          "qEn": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nइस गद्यांश का केंद्रीय विषय क्या है?",
+          "qHi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़ें और पूछे गए प्रश्नों के उत्तर दें।\nआज का विद्यार्थी कल का नागरिक है। उस पर राष्ट्र की भावी उन्नति निर्भर है। वह यदि आदर्श हुआ तो भविष्य में राष्ट्र को उन्नति के शिखर पर पहुँचा सकता है, देश में सुधार की सुरसरी प्रवाहित कर सकता है, समाज की कुरीतियों एवं अंधविश्वासों का अंत कर सकता है, अपने यहाँ ज्ञान-विज्ञान का प्रकाश फैला सकता है, जाति का नैतिक स्तर ऊँचा उठा सकता है। हमारे विद्यालय में शशिभूषण ऐसा ही विद्यार्थी है। वह बहुत परिश्रमी तथा अध्ययनशील है। दिन-रात पुस्तकों से चिपटा रहता है। पाठ्य-पुस्तकों के अतिरिक्त अन्य पुस्तकों का अध्ययन भी उसे प्रिय है। ज्ञान-वृद्धि के लिए वह सदैव प्रयत्नशील रहता है। ज्ञान की एक किरण मिलने की भी जहाँ उसे आशा होती है वहाँ जाने में वह आलस्य नहीं करता। विद्वानों के व्याख्यान एवं वाद-विवाद से वह अपने ज्ञान-भंडार को भरता रहता है। शशिभूषण जिज्ञासु है। विभिन्न विषयों के अध्यापकों से प्रश्न पूछ-पूछ कर अपनी शंकाओं का समाधान एवं कठिनाइयों का निराकरण करता रहता है। ऐसा करने में उसे तनिक भी संकोच नहीं है।\n\nइस गद्यांश का केंद्रीय विषय क्या है?",
+          "optEn": [
+            "नैतिक शिक्षा की आलोचना",
+            "विज्ञान का विकास",
+            "आदर्श विद्यार्थी का महत्व",
+            "विद्यालय की समस्याएँ"
+          ],
+          "optHi": [
+            "नैतिक शिक्षा की आलोचना",
+            "विज्ञान का विकास",
+            "आदर्श विद्यार्थी का महत्व",
+            "विद्यालय की समस्याएँ"
+          ],
+          "ans": 2,
+          "solEn": "",
+          "solHi": ""
+        }
+      ]
+    }
+  ]
+}
